@@ -115,32 +115,6 @@
    "avg_finish": 4.0
   },
   {
-   "manager": "Ellie",
-   "seasons": 2,
-   "record": "15-11",
-   "win_pct": 0.577,
-   "points_for": 3278.32,
-   "points_against": 3127.7,
-   "ppg": 126.09,
-   "all_play_pct": 0.526,
-   "playoff_record": "0-2",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 1,
-   "trades": 4,
-   "playoff_games": 2,
-   "playoff_wins": 0,
-   "playoff_win_pct": 0.0,
-   "playoff_points": 259.3,
-   "playoff_ppg": 129.65,
-   "career_high": 161.92,
-   "career_low": 90.9,
-   "avg_finish": 6.0
-  },
-  {
    "manager": "Uncle Ben",
    "seasons": 2,
    "record": "15-11",
@@ -165,6 +139,32 @@
    "career_high": 241.94,
    "career_low": 71.12,
    "avg_finish": 3.0
+  },
+  {
+   "manager": "Ellie",
+   "seasons": 2,
+   "record": "15-11",
+   "win_pct": 0.577,
+   "points_for": 3278.32,
+   "points_against": 3127.7,
+   "ppg": 126.09,
+   "all_play_pct": 0.526,
+   "playoff_record": "0-2",
+   "playoff_appearances": 1,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 1,
+   "trades": 4,
+   "playoff_games": 2,
+   "playoff_wins": 0,
+   "playoff_win_pct": 0.0,
+   "playoff_points": 259.3,
+   "playoff_ppg": 129.65,
+   "career_high": 161.92,
+   "career_low": 90.9,
+   "avg_finish": 6.0
   },
   {
    "manager": "Lytton",
@@ -245,32 +245,6 @@
    "avg_finish": null
   },
   {
-   "manager": "Mitchel",
-   "seasons": 1,
-   "record": "5-7",
-   "win_pct": 0.417,
-   "points_for": 1419.66,
-   "points_against": 1526.02,
-   "ppg": 118.31,
-   "all_play_pct": 0.402,
-   "playoff_record": "0-0",
-   "playoff_appearances": 0,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 1,
-   "trades": 2,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 177.26,
-   "career_low": 76.3,
-   "avg_finish": null
-  },
-  {
    "manager": "Tim",
    "seasons": 1,
    "record": "5-7",
@@ -294,6 +268,32 @@
    "playoff_ppg": null,
    "career_high": 162.84,
    "career_low": 89.32,
+   "avg_finish": null
+  },
+  {
+   "manager": "Mitchel",
+   "seasons": 1,
+   "record": "5-7",
+   "win_pct": 0.417,
+   "points_for": 1419.66,
+   "points_against": 1526.02,
+   "ppg": 118.31,
+   "all_play_pct": 0.402,
+   "playoff_record": "0-0",
+   "playoff_appearances": 0,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 1,
+   "trades": 2,
+   "playoff_games": 0,
+   "playoff_wins": 0,
+   "playoff_win_pct": null,
+   "playoff_points": 0.0,
+   "playoff_ppg": null,
+   "career_high": 177.26,
+   "career_low": 76.3,
    "avg_finish": null
   },
   {
@@ -2735,12 +2735,12 @@
    {
     "season": "2026",
     "manager": "Ellen",
-    "pickups": 39
+    "pickups": 41
    },
    {
     "season": "2026",
     "manager": "Tim",
-    "pickups": 38
+    "pickups": 40
    },
    {
     "season": "2025",
@@ -9837,13 +9837,13 @@
   }
  ],
  "playoff_odds": {
-  "Ellen": {
-   "make": 0.01,
-   "bye": 0.0,
-   "first": 0.0
+  "Uncle Ben": {
+   "make": 1.0,
+   "bye": 0.454,
+   "first": 0.032
   },
-  "Emily": {
-   "make": 0.0,
+  "Tim": {
+   "make": 0.038,
    "bye": 0.0,
    "first": 0.0
   },
@@ -9852,48 +9852,48 @@
    "bye": 0.0,
    "first": 0.0
   },
-  "Mitchel": {
-   "make": 0.004,
-   "bye": 0.0,
-   "first": 0.0
+  "Daniel": {
+   "make": 1.0,
+   "bye": 0.992,
+   "first": 0.946
   },
   "Ellie": {
    "make": 1.0,
-   "bye": 0.532,
+   "bye": 0.539,
    "first": 0.022
   },
-  "Tim": {
-   "make": 0.035,
-   "bye": 0.0,
-   "first": 0.0
-  },
   "Elisha": {
-   "make": 0.888,
-   "bye": 0.022,
+   "make": 0.896,
+   "bye": 0.016,
    "first": 0.0
   },
-  "Daniel": {
-   "make": 1.0,
-   "bye": 0.991,
-   "first": 0.951
-  },
-  "Matthew": {
-   "make": 0.603,
+  "Emily": {
+   "make": 0.0,
    "bye": 0.0,
    "first": 0.0
   },
-  "Uncle Ben": {
-   "make": 1.0,
-   "bye": 0.455,
-   "first": 0.028
-  },
-  "Elena": {
-   "make": 0.684,
+  "Ellen": {
+   "make": 0.005,
    "bye": 0.0,
    "first": 0.0
   },
   "Devin": {
    "make": 0.0,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Matthew": {
+   "make": 0.619,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Mitchel": {
+   "make": 0.006,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Elena": {
+   "make": 0.661,
    "bye": 0.0,
    "first": 0.0
   }
@@ -10829,6 +10829,16 @@
   },
   {
    "manager": "Elisha",
+   "player": "Keon Coleman",
+   "position": "WR",
+   "team": "BUF",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Elisha",
    "player": "Kyle McCord",
    "position": "QB",
    "team": "MIA",
@@ -10979,6 +10989,16 @@
   },
   {
    "manager": "Ellen",
+   "player": "Devaughn Vele",
+   "position": "WR",
+   "team": "NO",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Ellen",
    "player": "Cyrus Allen",
    "position": "WR",
    "team": "KC",
@@ -11009,9 +11029,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Tutu Atwell",
+   "player": "Jerry Jeudy",
    "position": "WR",
-   "team": "LAR",
+   "team": "CLE",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11969,9 +11989,9 @@
   },
   {
    "manager": "Tim",
-   "player": "12530",
-   "position": null,
-   "team": null,
+   "player": "Antonio Williams",
+   "position": "WR",
+   "team": "WAS",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11979,8 +11999,8 @@
   },
   {
    "manager": "Tim",
-   "player": "Antonio Williams",
-   "position": "WR",
+   "player": "Austin Ekeler",
+   "position": "RB",
    "team": "WAS",
    "drafted": "Undrafted",
    "years_kept": 0,
@@ -12019,6 +12039,16 @@
   },
   {
    "manager": "Tim",
+   "player": "Chris Godwin Jr.",
+   "position": "WR",
+   "team": "TB",
+   "drafted": "Round 8",
+   "years_kept": 0,
+   "cost": 7,
+   "status": "Round 7"
+  },
+  {
+   "manager": "Tim",
    "player": "Michael Pittman Jr.",
    "position": "WR",
    "team": "PIT",
@@ -12046,16 +12076,6 @@
    "years_kept": 0,
    "cost": 10,
    "status": "Round 10"
-  },
-  {
-   "manager": "Tim",
-   "player": "Mike Washington Jr.",
-   "position": "RB",
-   "team": "LV",
-   "drafted": "Round 12",
-   "years_kept": 0,
-   "cost": 11,
-   "status": "Round 11"
   },
   {
    "manager": "Tim",
@@ -12169,6 +12189,16 @@
   },
   {
    "manager": "Uncle Ben",
+   "player": "Dalton Schultz",
+   "position": "TE",
+   "team": "HOU",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Uncle Ben",
    "player": "Stefon Diggs",
    "position": "WR",
    "team": "WAS",
@@ -12216,16 +12246,6 @@
    "years_kept": 0,
    "cost": 9,
    "status": "Round 9"
-  },
-  {
-   "manager": "Uncle Ben",
-   "player": "Dallas Goedert",
-   "position": "TE",
-   "team": "PHI",
-   "drafted": "Round 11",
-   "years_kept": 0,
-   "cost": 10,
-   "status": "Round 10"
   },
   {
    "manager": "Uncle Ben",
