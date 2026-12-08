@@ -1,0 +1,1561 @@
+{
+ "league": "The Turkey Bowl",
+ "season": "2026",
+ "week": 13,
+ "next_week": 14,
+ "playoff_teams": 6,
+ "regular_complete": false,
+ "top": {
+  "manager": "Lytton",
+  "points": 172.44
+ },
+ "bottom": {
+  "manager": "Elena",
+  "points": 68.52
+ },
+ "blowout": {
+  "winner": "Emily",
+  "loser": "Elena",
+  "winner_points": 151.36,
+  "loser_points": 68.52,
+  "margin": 82.84000000000002,
+  "type": "regular"
+ },
+ "close": {
+  "winner": "Elisha",
+  "loser": "Tim",
+  "winner_points": 109.1,
+  "loser_points": 109.0,
+  "margin": 0.09999999999999432,
+  "type": "regular"
+ },
+ "upset": {
+  "winner": "Emily",
+  "loser": "Elena",
+  "winner_rank": 12,
+  "loser_rank": 5,
+  "gap": 7
+ },
+ "potw": {
+  "player": "Justin Jefferson",
+  "points": 40.9,
+  "manager": "Ellen"
+ },
+ "dud": {
+  "player": "Michael Penix Jr.",
+  "points": 0.0,
+  "manager": "Tim"
+ },
+ "blunder": {
+  "manager": "Matthew",
+  "left": 23.39999999999999,
+  "best": {
+   "player": "Josh Downs",
+   "points": 16.6
+  }
+ },
+ "results": [
+  {
+   "winner": "Elisha",
+   "loser": "Tim",
+   "winner_points": 109.1,
+   "loser_points": 109.0,
+   "margin": 0.09999999999999432,
+   "type": "regular"
+  },
+  {
+   "winner": "Ellen",
+   "loser": "Daniel",
+   "winner_points": 151.66,
+   "loser_points": 129.36,
+   "margin": 22.299999999999983,
+   "type": "regular"
+  },
+  {
+   "winner": "Lytton",
+   "loser": "Ellie",
+   "winner_points": 172.44,
+   "loser_points": 163.74,
+   "margin": 8.699999999999989,
+   "type": "regular"
+  },
+  {
+   "winner": "Emily",
+   "loser": "Elena",
+   "winner_points": 151.36,
+   "loser_points": 68.52,
+   "margin": 82.84000000000002,
+   "type": "regular"
+  },
+  {
+   "winner": "Matthew",
+   "loser": "Devin",
+   "winner_points": 118.98,
+   "loser_points": 110.28,
+   "margin": 8.700000000000003,
+   "type": "regular"
+  },
+  {
+   "winner": "Uncle Ben",
+   "loser": "Mitchel",
+   "winner_points": 126.32,
+   "loser_points": 107.7,
+   "margin": 18.61999999999999,
+   "type": "regular"
+  }
+ ],
+ "teams": {
+  "Daniel": {
+   "record": "10-3",
+   "seed": 1,
+   "ppg": 153.81,
+   "power_rank": 2,
+   "move": 0,
+   "last3": 137.91,
+   "odds": 1.0,
+   "week": {
+    "points": 129.36,
+    "result": "L",
+    "opponent": "Ellen",
+    "opp_points": 151.66,
+    "bench_left": 10.819999999999965,
+    "best_bench": {
+     "player": "Andy Dalton",
+     "points": 12.42
+    }
+   }
+  },
+  "Uncle Ben": {
+   "record": "9-4",
+   "seed": 2,
+   "ppg": 153.31,
+   "power_rank": 1,
+   "move": 0,
+   "last3": 166.25,
+   "odds": 1.0,
+   "week": {
+    "points": 126.32,
+    "result": "W",
+    "opponent": "Mitchel",
+    "opp_points": 107.7,
+    "bench_left": 9.0,
+    "best_bench": {
+     "player": "Caleb Douglas",
+     "points": 11.0
+    }
+   }
+  },
+  "Ellie": {
+   "record": "9-4",
+   "seed": 3,
+   "ppg": 137.78,
+   "power_rank": 3,
+   "move": 1,
+   "last3": 153.1,
+   "odds": 1.0,
+   "week": {
+    "points": 163.74,
+    "result": "L",
+    "opponent": "Lytton",
+    "opp_points": 172.44,
+    "bench_left": 9.119999999999976,
+    "best_bench": {
+     "player": "Baker Mayfield",
+     "points": 20.36
+    }
+   }
+  },
+  "Elisha": {
+   "record": "8-5",
+   "seed": 4,
+   "ppg": 133.4,
+   "power_rank": 6,
+   "move": 0,
+   "last3": 117.42,
+   "odds": 1.0,
+   "week": {
+    "points": 109.1,
+    "result": "W",
+    "opponent": "Tim",
+    "opp_points": 109.0,
+    "bench_left": 0.0,
+    "best_bench": {
+     "player": "Kyle McCord",
+     "points": 10.78
+    }
+   }
+  },
+  "Lytton": {
+   "record": "7-6",
+   "seed": 5,
+   "ppg": 149.86,
+   "power_rank": 4,
+   "move": -1,
+   "last3": 151.09,
+   "odds": 1.0,
+   "week": {
+    "points": 172.44,
+    "result": "W",
+    "opponent": "Ellie",
+    "opp_points": 163.74,
+    "bench_left": 5.840000000000032,
+    "best_bench": {
+     "player": "Shedeur Sanders",
+     "points": 21.86
+    }
+   }
+  },
+  "Matthew": {
+   "record": "7-6",
+   "seed": 6,
+   "ppg": 134.35,
+   "power_rank": 7,
+   "move": 1,
+   "last3": 111.38,
+   "odds": 0.89,
+   "week": {
+    "points": 118.98,
+    "result": "W",
+    "opponent": "Devin",
+    "opp_points": 110.28,
+    "bench_left": 23.39999999999999,
+    "best_bench": {
+     "player": "Josh Downs",
+     "points": 16.6
+    }
+   }
+  },
+  "Elena": {
+   "record": "6-7",
+   "seed": 7,
+   "ppg": 130.86,
+   "power_rank": 8,
+   "move": -3,
+   "last3": 110.39,
+   "odds": 0.11,
+   "week": {
+    "points": 68.52,
+    "result": "L",
+    "opponent": "Emily",
+    "opp_points": 151.36,
+    "bench_left": 16.239999999999995,
+    "best_bench": {
+     "player": "Xavier Hutchinson",
+     "points": 12.3
+    }
+   }
+  },
+  "Ellen": {
+   "record": "5-8",
+   "seed": 8,
+   "ppg": 139.96,
+   "power_rank": 5,
+   "move": 2,
+   "last3": 143.55,
+   "odds": 0.0,
+   "week": {
+    "points": 151.66,
+    "result": "W",
+    "opponent": "Daniel",
+    "opp_points": 129.36,
+    "bench_left": 12.499999999999972,
+    "best_bench": {
+     "player": "Trevor Lawrence",
+     "points": 13.56
+    }
+   }
+  },
+  "Tim": {
+   "record": "5-8",
+   "seed": 9,
+   "ppg": 126.0,
+   "power_rank": 9,
+   "move": 0,
+   "last3": 120.39,
+   "odds": 0.0,
+   "week": {
+    "points": 109.0,
+    "result": "L",
+    "opponent": "Elisha",
+    "opp_points": 109.1,
+    "bench_left": 21.100000000000023,
+    "best_bench": {
+     "player": "RJ Harvey",
+     "points": 17.6
+    }
+   }
+  },
+  "Mitchel": {
+   "record": "5-8",
+   "seed": 10,
+   "ppg": 117.49,
+   "power_rank": 11,
+   "move": -1,
+   "last3": 108.77,
+   "odds": 0.0,
+   "week": {
+    "points": 107.7,
+    "result": "L",
+    "opponent": "Uncle Ben",
+    "opp_points": 126.32,
+    "bench_left": 0.0,
+    "best_bench": {
+     "player": "Juwan Johnson",
+     "points": 1.3
+    }
+   }
+  },
+  "Emily": {
+   "record": "4-9",
+   "seed": 11,
+   "ppg": 118.39,
+   "power_rank": 10,
+   "move": 2,
+   "last3": 130.26,
+   "odds": 0.0,
+   "week": {
+    "points": 151.36,
+    "result": "W",
+    "opponent": "Elena",
+    "opp_points": 68.52,
+    "bench_left": 10.099999999999994,
+    "best_bench": {
+     "player": "Xavier Worthy",
+     "points": 8.5
+    }
+   }
+  },
+  "Devin": {
+   "record": "3-10",
+   "seed": 12,
+   "ppg": 119.23,
+   "power_rank": 12,
+   "move": -1,
+   "last3": 109.11,
+   "odds": 0.0,
+   "week": {
+    "points": 110.28,
+    "result": "L",
+    "opponent": "Matthew",
+    "opp_points": 118.98,
+    "bench_left": 2.9000000000000057,
+    "best_bench": {
+     "player": "Michael Pittman Jr.",
+     "points": 4.9
+    }
+   }
+  }
+ },
+ "h2h": {
+  "Daniel|Uncle Ben": [
+   4,
+   0,
+   0
+  ],
+  "Daniel|Ellie": [
+   3,
+   0,
+   0
+  ],
+  "Daniel|Elisha": [
+   1,
+   2,
+   0
+  ],
+  "Daniel|Lytton": [
+   1,
+   0,
+   0
+  ],
+  "Daniel|Matthew": [
+   3,
+   0,
+   0
+  ],
+  "Daniel|Elena": [
+   0,
+   1,
+   0
+  ],
+  "Daniel|Ellen": [
+   1,
+   1,
+   0
+  ],
+  "Daniel|Tim": [
+   1,
+   0,
+   0
+  ],
+  "Daniel|Mitchel": [
+   1,
+   0,
+   0
+  ],
+  "Daniel|Emily": [
+   2,
+   2,
+   0
+  ],
+  "Daniel|Devin": [
+   2,
+   0,
+   0
+  ],
+  "Uncle Ben|Daniel": [
+   0,
+   4,
+   0
+  ],
+  "Uncle Ben|Ellie": [
+   1,
+   2,
+   0
+  ],
+  "Uncle Ben|Elisha": [
+   3,
+   1,
+   0
+  ],
+  "Uncle Ben|Lytton": [
+   0,
+   1,
+   0
+  ],
+  "Uncle Ben|Matthew": [
+   3,
+   0,
+   0
+  ],
+  "Uncle Ben|Elena": [
+   0,
+   1,
+   0
+  ],
+  "Uncle Ben|Ellen": [
+   1,
+   1,
+   0
+  ],
+  "Uncle Ben|Tim": [
+   1,
+   0,
+   0
+  ],
+  "Uncle Ben|Mitchel": [
+   2,
+   0,
+   0
+  ],
+  "Uncle Ben|Emily": [
+   2,
+   1,
+   0
+  ],
+  "Uncle Ben|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Ellie|Daniel": [
+   0,
+   3,
+   0
+  ],
+  "Ellie|Uncle Ben": [
+   2,
+   1,
+   0
+  ],
+  "Ellie|Elisha": [
+   2,
+   1,
+   0
+  ],
+  "Ellie|Lytton": [
+   1,
+   1,
+   0
+  ],
+  "Ellie|Matthew": [
+   2,
+   1,
+   0
+  ],
+  "Ellie|Elena": [
+   1,
+   0,
+   0
+  ],
+  "Ellie|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Ellie|Tim": [
+   1,
+   0,
+   0
+  ],
+  "Ellie|Mitchel": [
+   1,
+   1,
+   0
+  ],
+  "Ellie|Emily": [
+   1,
+   3,
+   0
+  ],
+  "Ellie|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Elisha|Daniel": [
+   2,
+   1,
+   0
+  ],
+  "Elisha|Uncle Ben": [
+   1,
+   3,
+   0
+  ],
+  "Elisha|Ellie": [
+   1,
+   2,
+   0
+  ],
+  "Elisha|Lytton": [
+   1,
+   1,
+   0
+  ],
+  "Elisha|Matthew": [
+   2,
+   1,
+   0
+  ],
+  "Elisha|Elena": [
+   1,
+   0,
+   0
+  ],
+  "Elisha|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Elisha|Tim": [
+   2,
+   0,
+   0
+  ],
+  "Elisha|Mitchel": [
+   0,
+   1,
+   0
+  ],
+  "Elisha|Emily": [
+   3,
+   1,
+   0
+  ],
+  "Elisha|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Lytton|Daniel": [
+   0,
+   1,
+   0
+  ],
+  "Lytton|Uncle Ben": [
+   1,
+   0,
+   0
+  ],
+  "Lytton|Ellie": [
+   1,
+   1,
+   0
+  ],
+  "Lytton|Elisha": [
+   1,
+   1,
+   0
+  ],
+  "Lytton|Matthew": [
+   0,
+   1,
+   0
+  ],
+  "Lytton|Elena": [
+   1,
+   0,
+   0
+  ],
+  "Lytton|Ellen": [
+   0,
+   1,
+   0
+  ],
+  "Lytton|Tim": [
+   0,
+   1,
+   0
+  ],
+  "Lytton|Mitchel": [
+   1,
+   0,
+   0
+  ],
+  "Lytton|Emily": [
+   1,
+   0,
+   0
+  ],
+  "Lytton|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Matthew|Daniel": [
+   0,
+   3,
+   0
+  ],
+  "Matthew|Uncle Ben": [
+   0,
+   3,
+   0
+  ],
+  "Matthew|Ellie": [
+   1,
+   2,
+   0
+  ],
+  "Matthew|Elisha": [
+   1,
+   2,
+   0
+  ],
+  "Matthew|Lytton": [
+   1,
+   0,
+   0
+  ],
+  "Matthew|Elena": [
+   1,
+   1,
+   0
+  ],
+  "Matthew|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Matthew|Tim": [
+   0,
+   1,
+   0
+  ],
+  "Matthew|Mitchel": [
+   1,
+   0,
+   0
+  ],
+  "Matthew|Emily": [
+   1,
+   2,
+   0
+  ],
+  "Matthew|Devin": [
+   1,
+   1,
+   0
+  ],
+  "Elena|Daniel": [
+   1,
+   0,
+   0
+  ],
+  "Elena|Uncle Ben": [
+   1,
+   0,
+   0
+  ],
+  "Elena|Ellie": [
+   0,
+   1,
+   0
+  ],
+  "Elena|Elisha": [
+   0,
+   1,
+   0
+  ],
+  "Elena|Lytton": [
+   0,
+   1,
+   0
+  ],
+  "Elena|Matthew": [
+   1,
+   1,
+   0
+  ],
+  "Elena|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Elena|Tim": [
+   1,
+   0,
+   0
+  ],
+  "Elena|Mitchel": [
+   0,
+   1,
+   0
+  ],
+  "Elena|Emily": [
+   1,
+   1,
+   0
+  ],
+  "Elena|Devin": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Daniel": [
+   1,
+   1,
+   0
+  ],
+  "Ellen|Uncle Ben": [
+   1,
+   1,
+   0
+  ],
+  "Ellen|Ellie": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Elisha": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Lytton": [
+   1,
+   0,
+   0
+  ],
+  "Ellen|Matthew": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Elena": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Tim": [
+   1,
+   0,
+   0
+  ],
+  "Ellen|Mitchel": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Emily": [
+   0,
+   1,
+   0
+  ],
+  "Ellen|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Tim|Daniel": [
+   0,
+   1,
+   0
+  ],
+  "Tim|Uncle Ben": [
+   0,
+   1,
+   0
+  ],
+  "Tim|Ellie": [
+   0,
+   1,
+   0
+  ],
+  "Tim|Elisha": [
+   0,
+   2,
+   0
+  ],
+  "Tim|Lytton": [
+   1,
+   0,
+   0
+  ],
+  "Tim|Matthew": [
+   1,
+   0,
+   0
+  ],
+  "Tim|Elena": [
+   0,
+   1,
+   0
+  ],
+  "Tim|Ellen": [
+   0,
+   1,
+   0
+  ],
+  "Tim|Mitchel": [
+   1,
+   0,
+   0
+  ],
+  "Tim|Emily": [
+   1,
+   1,
+   0
+  ],
+  "Tim|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Mitchel|Daniel": [
+   0,
+   1,
+   0
+  ],
+  "Mitchel|Uncle Ben": [
+   0,
+   2,
+   0
+  ],
+  "Mitchel|Ellie": [
+   1,
+   1,
+   0
+  ],
+  "Mitchel|Elisha": [
+   1,
+   0,
+   0
+  ],
+  "Mitchel|Lytton": [
+   0,
+   1,
+   0
+  ],
+  "Mitchel|Matthew": [
+   0,
+   1,
+   0
+  ],
+  "Mitchel|Elena": [
+   1,
+   0,
+   0
+  ],
+  "Mitchel|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Mitchel|Tim": [
+   0,
+   1,
+   0
+  ],
+  "Mitchel|Emily": [
+   0,
+   1,
+   0
+  ],
+  "Mitchel|Devin": [
+   1,
+   0,
+   0
+  ],
+  "Emily|Daniel": [
+   2,
+   2,
+   0
+  ],
+  "Emily|Uncle Ben": [
+   1,
+   2,
+   0
+  ],
+  "Emily|Ellie": [
+   3,
+   1,
+   0
+  ],
+  "Emily|Elisha": [
+   1,
+   3,
+   0
+  ],
+  "Emily|Lytton": [
+   0,
+   1,
+   0
+  ],
+  "Emily|Matthew": [
+   2,
+   1,
+   0
+  ],
+  "Emily|Elena": [
+   1,
+   1,
+   0
+  ],
+  "Emily|Ellen": [
+   1,
+   0,
+   0
+  ],
+  "Emily|Tim": [
+   1,
+   1,
+   0
+  ],
+  "Emily|Mitchel": [
+   1,
+   0,
+   0
+  ],
+  "Emily|Devin": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Daniel": [
+   0,
+   2,
+   0
+  ],
+  "Devin|Uncle Ben": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Ellie": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Elisha": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Lytton": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Matthew": [
+   1,
+   1,
+   0
+  ],
+  "Devin|Elena": [
+   1,
+   0,
+   0
+  ],
+  "Devin|Ellen": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Tim": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Mitchel": [
+   0,
+   1,
+   0
+  ],
+  "Devin|Emily": [
+   1,
+   0,
+   0
+  ]
+ },
+ "power": [
+  {
+   "rank": 1,
+   "move": 0,
+   "manager": "Uncle Ben",
+   "record": "9-4",
+   "power": 95.8,
+   "win_pct": 0.692,
+   "all_play_pct": 0.65,
+   "ppg": 153.31,
+   "last3": 166.25,
+   "scores": [
+    150.48,
+    128.14,
+    100.74,
+    158.2,
+    143.04,
+    173.5,
+    139.9,
+    159.7,
+    171.82,
+    168.76,
+    130.5,
+    241.94,
+    126.32
+   ]
+  },
+  {
+   "rank": 2,
+   "move": 0,
+   "manager": "Daniel",
+   "record": "10-3",
+   "power": 93.2,
+   "win_pct": 0.769,
+   "all_play_pct": 0.727,
+   "ppg": 153.81,
+   "last3": 137.91,
+   "scores": [
+    217.86,
+    171.88,
+    145.84,
+    177.82,
+    143.18,
+    155.76,
+    153.34,
+    143.5,
+    192.9,
+    83.7,
+    110.42,
+    173.94,
+    129.36
+   ]
+  },
+  {
+   "rank": 3,
+   "move": 1,
+   "manager": "Ellie",
+   "record": "9-4",
+   "power": 89.3,
+   "win_pct": 0.692,
+   "all_play_pct": 0.601,
+   "ppg": 137.78,
+   "last3": 153.1,
+   "scores": [
+    90.9,
+    155.36,
+    151.42,
+    152.68,
+    112.3,
+    136.72,
+    144.7,
+    115.74,
+    135.18,
+    136.86,
+    141.46,
+    154.1,
+    163.74
+   ]
+  },
+  {
+   "rank": 4,
+   "move": -1,
+   "manager": "Lytton",
+   "record": "7-6",
+   "power": 87.1,
+   "win_pct": 0.538,
+   "all_play_pct": 0.629,
+   "ppg": 149.86,
+   "last3": 151.09,
+   "scores": [
+    111.12,
+    122.7,
+    126.6,
+    152.92,
+    186.68,
+    180.98,
+    148.92,
+    124.04,
+    114.4,
+    226.48,
+    132.52,
+    148.32,
+    172.44
+   ]
+  },
+  {
+   "rank": 5,
+   "move": 2,
+   "manager": "Ellen",
+   "record": "5-8",
+   "power": 77.0,
+   "win_pct": 0.385,
+   "all_play_pct": 0.517,
+   "ppg": 139.96,
+   "last3": 143.55,
+   "scores": [
+    200.68,
+    114.36,
+    135.52,
+    116.16,
+    168.22,
+    124.78,
+    131.4,
+    134.82,
+    122.96,
+    139.88,
+    125.56,
+    153.44,
+    151.66
+   ]
+  },
+  {
+   "rank": 6,
+   "move": 0,
+   "manager": "Elisha",
+   "record": "8-5",
+   "power": 75.1,
+   "win_pct": 0.615,
+   "all_play_pct": 0.49,
+   "ppg": 133.4,
+   "last3": 117.42,
+   "scores": [
+    96.38,
+    166.2,
+    136.36,
+    103.78,
+    156.42,
+    123.28,
+    141.44,
+    180.4,
+    134.14,
+    143.48,
+    92.46,
+    150.7,
+    109.1
+   ]
+  },
+  {
+   "rank": 7,
+   "move": 1,
+   "manager": "Matthew",
+   "record": "7-6",
+   "power": 71.9,
+   "win_pct": 0.538,
+   "all_play_pct": 0.497,
+   "ppg": 134.35,
+   "last3": 111.38,
+   "scores": [
+    166.42,
+    136.56,
+    159.8,
+    140.48,
+    197.06,
+    136.4,
+    133.28,
+    118.24,
+    93.82,
+    130.3,
+    113.32,
+    101.84,
+    118.98
+   ]
+  },
+  {
+   "rank": 8,
+   "move": -3,
+   "manager": "Elena",
+   "record": "6-7",
+   "power": 69.0,
+   "win_pct": 0.462,
+   "all_play_pct": 0.49,
+   "ppg": 130.86,
+   "last3": 110.39,
+   "scores": [
+    115.0,
+    140.84,
+    182.34,
+    114.68,
+    177.96,
+    76.7,
+    148.18,
+    146.68,
+    96.72,
+    170.88,
+    129.1,
+    133.54,
+    68.52
+   ]
+  },
+  {
+   "rank": 9,
+   "move": 0,
+   "manager": "Tim",
+   "record": "5-8",
+   "power": 66.5,
+   "win_pct": 0.385,
+   "all_play_pct": 0.406,
+   "ppg": 126.0,
+   "last3": 120.39,
+   "scores": [
+    152.24,
+    134.0,
+    143.7,
+    89.96,
+    118.54,
+    114.28,
+    129.74,
+    116.56,
+    121.46,
+    156.42,
+    162.84,
+    89.32,
+    109.0
+   ]
+  },
+  {
+   "rank": 10,
+   "move": 2,
+   "manager": "Emily",
+   "record": "4-9",
+   "power": 63.0,
+   "win_pct": 0.308,
+   "all_play_pct": 0.301,
+   "ppg": 118.39,
+   "last3": 130.26,
+   "scores": [
+    136.68,
+    95.28,
+    112.98,
+    132.94,
+    100.4,
+    140.68,
+    118.34,
+    110.54,
+    118.36,
+    82.1,
+    81.4,
+    158.02,
+    151.36
+   ]
+  },
+  {
+   "rank": 11,
+   "move": -1,
+   "manager": "Mitchel",
+   "record": "5-8",
+   "power": 61.8,
+   "win_pct": 0.385,
+   "all_play_pct": 0.378,
+   "ppg": 117.49,
+   "last3": 108.77,
+   "scores": [
+    136.34,
+    99.8,
+    144.14,
+    134.58,
+    76.3,
+    90.58,
+    154.26,
+    177.26,
+    96.82,
+    90.98,
+    134.3,
+    84.3,
+    107.7
+   ]
+  },
+  {
+   "rank": 12,
+   "move": -1,
+   "manager": "Devin",
+   "record": "3-10",
+   "power": 56.4,
+   "win_pct": 0.231,
+   "all_play_pct": 0.315,
+   "ppg": 119.23,
+   "last3": 109.11,
+   "scores": [
+    131.6,
+    139.76,
+    116.1,
+    151.2,
+    118.44,
+    112.86,
+    114.24,
+    106.04,
+    125.28,
+    107.16,
+    122.1,
+    94.96,
+    110.28
+   ]
+  }
+ ],
+ "injuries": {
+  "Tim": [
+   [
+    "Brock Bowers",
+    "O"
+   ],
+   [
+    "Matthew Golden",
+    "Q"
+   ],
+   [
+    "Jeremiyah Love",
+    "IR"
+   ],
+   [
+    "Antonio Williams",
+    "O"
+   ],
+   [
+    "Chris Godwin Jr.",
+    "Q"
+   ]
+  ],
+  "Daniel": [
+   [
+    "Bhayshul Tuten",
+    "O"
+   ],
+   [
+    "Tyler Shough",
+    "O"
+   ],
+   [
+    "Kyren Williams",
+    "Q"
+   ]
+  ],
+  "Elisha": [
+   [
+    "Drake Maye",
+    "O"
+   ],
+   [
+    "Keon Coleman",
+    "O"
+   ],
+   [
+    "Tyjae Spears",
+    "IR"
+   ]
+  ],
+  "Ellie": [
+   [
+    "Colston Loveland",
+    "O"
+   ],
+   [
+    "Deebo Samuel Sr.",
+    "O"
+   ],
+   [
+    "Drake London",
+    "Q"
+   ]
+  ],
+  "Elena": [
+   [
+    "Jayden Reed",
+    "IR"
+   ],
+   [
+    "Cam Skattebo",
+    "O"
+   ],
+   [
+    "Davante Adams",
+    "IR"
+   ],
+   [
+    "Matthew Stafford",
+    "Q"
+   ],
+   [
+    "Rico Dowdle",
+    "O"
+   ],
+   [
+    "Kenny Gainwell",
+    "IR"
+   ],
+   [
+    "Jameson Williams",
+    "Q"
+   ]
+  ],
+  "Ellen": [
+   [
+    "Javonte Williams",
+    "Q"
+   ],
+   [
+    "Alec Pierce",
+    "IR"
+   ],
+   [
+    "Brenton Strange",
+    "O"
+   ]
+  ],
+  "Emily": [
+   [
+    "Caleb Williams",
+    "Q"
+   ],
+   [
+    "Kimani Vidal",
+    "O"
+   ],
+   [
+    "Dontayvion Wicks",
+    "IR"
+   ]
+  ],
+  "Matthew": [
+   [
+    "Jayden Daniels",
+    "O"
+   ],
+   [
+    "Quinshon Judkins",
+    "Q"
+   ]
+  ],
+  "Lytton": [
+   [
+    "Carson Beck",
+    "O"
+   ],
+   [
+    "Malik Willis",
+    "IR"
+   ],
+   [
+    "Jahmyr Gibbs",
+    "Q"
+   ],
+   [
+    "Parker Washington",
+    "O"
+   ],
+   [
+    "Jordan Addison",
+    "Q"
+   ]
+  ],
+  "Mitchel": [
+   [
+    "Michael Wilson",
+    "IR"
+   ],
+   [
+    "Tank Dell",
+    "Q"
+   ]
+  ],
+  "Uncle Ben": [
+   [
+    "Seth McGowan",
+    "O"
+   ]
+  ],
+  "Devin": [
+   [
+    "Ollie Gordon II",
+    "Q"
+   ],
+   [
+    "Jadarian Price",
+    "O"
+   ],
+   [
+    "Keenan Allen",
+    "Q"
+   ],
+   [
+    "CeeDee Lamb",
+    "Q"
+   ],
+   [
+    "Tee Higgins",
+    "O"
+   ],
+   [
+    "Wan'Dale Robinson",
+    "IR"
+   ],
+   [
+    "Isiah Pacheco",
+    "IR"
+   ]
+  ]
+ },
+ "trades": [],
+ "slate": [
+  [
+   "Tim",
+   "Elena",
+   null
+  ],
+  [
+   "Daniel",
+   "Mitchel",
+   null
+  ],
+  [
+   "Elisha",
+   "Ellie",
+   null
+  ],
+  [
+   "Ellen",
+   "Matthew",
+   null
+  ],
+  [
+   "Emily",
+   "Devin",
+   null
+  ],
+  [
+   "Lytton",
+   "Uncle Ben",
+   null
+  ]
+ ],
+ "turkey": "Devin"
+}
