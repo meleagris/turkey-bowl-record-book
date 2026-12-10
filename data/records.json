@@ -271,32 +271,6 @@
    "avg_finish": 8.0
   },
   {
-   "manager": "Ellen",
-   "seasons": 1,
-   "record": "5-8",
-   "win_pct": 0.385,
-   "points_for": 1819.44,
-   "points_against": 1983.56,
-   "ppg": 139.96,
-   "all_play_pct": 0.517,
-   "playoff_record": "0-0",
-   "playoff_appearances": 0,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 0,
-   "trades": 4,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 200.68,
-   "career_low": 114.36,
-   "avg_finish": null
-  },
-  {
    "manager": "Mitchel",
    "seasons": 1,
    "record": "5-8",
@@ -320,6 +294,32 @@
    "playoff_ppg": null,
    "career_high": 177.26,
    "career_low": 76.3,
+   "avg_finish": null
+  },
+  {
+   "manager": "Ellen",
+   "seasons": 1,
+   "record": "5-8",
+   "win_pct": 0.385,
+   "points_for": 1819.44,
+   "points_against": 1983.56,
+   "ppg": 139.96,
+   "all_play_pct": 0.517,
+   "playoff_record": "0-0",
+   "playoff_appearances": 0,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 0,
+   "trades": 4,
+   "playoff_games": 0,
+   "playoff_wins": 0,
+   "playoff_win_pct": null,
+   "playoff_points": 0.0,
+   "playoff_ppg": null,
+   "career_high": 200.68,
+   "career_low": 114.36,
    "avg_finish": null
   },
   {
@@ -2727,6 +2727,11 @@
    },
    {
     "season": "2026",
+    "manager": "Devin",
+    "spent": 200
+   },
+   {
+    "season": "2026",
     "manager": "Lytton",
     "spent": 200
    },
@@ -2734,11 +2739,6 @@
     "season": "2026",
     "manager": "Emily",
     "spent": 190
-   },
-   {
-    "season": "2026",
-    "manager": "Uncle Ben",
-    "spent": 165
    }
   ],
   "most_pickups_season": [
@@ -2754,13 +2754,13 @@
    },
    {
     "season": "2026",
-    "manager": "Tim",
-    "pickups": 43
+    "manager": "Ellen",
+    "pickups": 46
    },
    {
     "season": "2026",
-    "manager": "Ellen",
-    "pickups": 42
+    "manager": "Tim",
+    "pickups": 45
    },
    {
     "season": "2025",
@@ -9450,7 +9450,7 @@
       "manager": "Ellie",
       "player": "Joe Mixon",
       "position": "RB",
-      "team": null,
+      "team": "SEA",
       "keeper": false
      },
      {
@@ -9966,48 +9966,8 @@
    "bye": 0.0,
    "first": 0.0
   },
-  "Elena": {
-   "make": 0.11,
-   "bye": 0.0,
-   "first": 0.0
-  },
-  "Matthew": {
-   "make": 0.89,
-   "bye": 0.0,
-   "first": 0.0
-  },
-  "Uncle Ben": {
-   "make": 1.0,
-   "bye": 0.736,
-   "first": 0.125
-  },
   "Lytton": {
    "make": 1.0,
-   "bye": 0.0,
-   "first": 0.0
-  },
-  "Daniel": {
-   "make": 1.0,
-   "bye": 1.0,
-   "first": 0.875
-  },
-  "Devin": {
-   "make": 0.0,
-   "bye": 0.0,
-   "first": 0.0
-  },
-  "Ellie": {
-   "make": 1.0,
-   "bye": 0.264,
-   "first": 0.0
-  },
-  "Ellen": {
-   "make": 0.0,
-   "bye": 0.0,
-   "first": 0.0
-  },
-  "Emily": {
-   "make": 0.0,
    "bye": 0.0,
    "first": 0.0
   },
@@ -10016,10 +9976,50 @@
    "bye": 0.0,
    "first": 0.0
   },
+  "Matthew": {
+   "make": 0.895,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Ellie": {
+   "make": 1.0,
+   "bye": 0.259,
+   "first": 0.0
+  },
+  "Devin": {
+   "make": 0.0,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Elena": {
+   "make": 0.105,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Ellen": {
+   "make": 0.0,
+   "bye": 0.0,
+   "first": 0.0
+  },
+  "Daniel": {
+   "make": 1.0,
+   "bye": 1.0,
+   "first": 0.868
+  },
+  "Emily": {
+   "make": 0.0,
+   "bye": 0.0,
+   "first": 0.0
+  },
   "Tim": {
    "make": 0.0,
    "bye": 0.0,
    "first": 0.0
+  },
+  "Uncle Ben": {
+   "make": 1.0,
+   "bye": 0.741,
+   "first": 0.132
   }
  },
  "last_week": {
@@ -10663,6 +10663,16 @@
   },
   {
    "manager": "Devin",
+   "player": "Joe Mixon",
+   "position": "RB",
+   "team": "SEA",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Devin",
    "player": "Michael Pittman Jr.",
    "position": "WR",
    "team": "PIT",
@@ -10690,16 +10700,6 @@
    "years_kept": 0,
    "cost": 9,
    "status": "Round 9"
-  },
-  {
-   "manager": "Devin",
-   "player": "Mark Andrews",
-   "position": "TE",
-   "team": "BAL",
-   "drafted": "Round 11",
-   "years_kept": 0,
-   "cost": 10,
-   "status": "Round 10"
   },
   {
    "manager": "Devin",
@@ -10963,9 +10963,9 @@
   },
   {
    "manager": "Elisha",
-   "player": "Keon Coleman",
-   "position": "WR",
-   "team": "BUF",
+   "player": "Kyle McCord",
+   "position": "QB",
+   "team": "MIA",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -10973,9 +10973,19 @@
   },
   {
    "manager": "Elisha",
-   "player": "Kyle McCord",
-   "position": "QB",
-   "team": "MIA",
+   "player": "Xavier Restrepo",
+   "position": "WR",
+   "team": "TEN",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Elisha",
+   "player": "Mack Hollins",
+   "position": "WR",
+   "team": "NE",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11053,16 +11063,6 @@
   },
   {
    "manager": "Elisha",
-   "player": "Rachaad White",
-   "position": "RB",
-   "team": "WAS",
-   "drafted": "Round 13",
-   "years_kept": 0,
-   "cost": 12,
-   "status": "Round 12"
-  },
-  {
-   "manager": "Elisha",
    "player": "Tyjae Spears",
    "position": "RB",
    "team": "TEN",
@@ -11123,6 +11123,16 @@
   },
   {
    "manager": "Ellen",
+   "player": "Sione Vaki",
+   "position": "RB",
+   "team": "DET",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Ellen",
    "player": "Devaughn Vele",
    "position": "WR",
    "team": "NO",
@@ -11133,19 +11143,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Nate Boerkircher",
-   "position": "TE",
-   "team": "JAX",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Ellen",
-   "player": "Cyrus Allen",
+   "player": "Reggie Virgil",
    "position": "WR",
-   "team": "KC",
+   "team": "ARI",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11153,19 +11153,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Cooper Kupp",
-   "position": "WR",
-   "team": "SEA",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Ellen",
-   "player": "Mike Gesicki",
+   "player": "Eli Raridon",
    "position": "TE",
-   "team": "CIN",
+   "team": "NE",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11393,6 +11383,16 @@
   },
   {
    "manager": "Ellie",
+   "player": "Tyrone Tracy Jr.",
+   "position": "RB",
+   "team": "NYG",
+   "drafted": "Round 14",
+   "years_kept": 0,
+   "cost": 13,
+   "status": "Round 13"
+  },
+  {
+   "manager": "Ellie",
    "player": "Dylan Sampson",
    "position": "RB",
    "team": "CLE",
@@ -11493,20 +11493,20 @@
   },
   {
    "manager": "Emily",
-   "player": "Courtland Sutton",
-   "position": "WR",
-   "team": "DEN",
-   "drafted": "Round 6",
+   "player": "Darren Waller",
+   "position": "TE",
+   "team": "CAR",
+   "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
    "status": "Round 5"
   },
   {
    "manager": "Emily",
-   "player": "Colby Parkinson",
-   "position": "TE",
-   "team": "LAR",
-   "drafted": "Undrafted",
+   "player": "Courtland Sutton",
+   "position": "WR",
+   "team": "DEN",
+   "drafted": "Round 6",
    "years_kept": 0,
    "cost": 5,
    "status": "Round 5"
@@ -12133,16 +12133,6 @@
   },
   {
    "manager": "Tim",
-   "player": "Devin Singletary",
-   "position": "RB",
-   "team": "NYG",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Tim",
    "player": "Breece Hall",
    "position": "RB",
    "team": "NYJ",
@@ -12166,6 +12156,16 @@
    "player": "Chris Godwin Jr.",
    "position": "WR",
    "team": "TB",
+   "drafted": "Round 8",
+   "years_kept": 0,
+   "cost": 7,
+   "status": "Round 7"
+  },
+  {
+   "manager": "Tim",
+   "player": "Quentin Johnston",
+   "position": "WR",
+   "team": "LAC",
    "drafted": "Round 8",
    "years_kept": 0,
    "cost": 7,
@@ -12200,6 +12200,16 @@
    "years_kept": 0,
    "cost": 12,
    "status": "Round 12"
+  },
+  {
+   "manager": "Tim",
+   "player": "Omar Cooper Jr.",
+   "position": "WR",
+   "team": "NYJ",
+   "drafted": "Round 14",
+   "years_kept": 0,
+   "cost": 13,
+   "status": "Round 13"
   },
   {
    "manager": "Tim",
@@ -12276,16 +12286,6 @@
    "player": "Caleb Douglas",
    "position": "WR",
    "team": "MIA",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Uncle Ben",
-   "player": "Seth McGowan",
-   "position": "RB",
-   "team": "IND",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
