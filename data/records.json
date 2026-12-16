@@ -167,32 +167,6 @@
    "avg_finish": 6.0
   },
   {
-   "manager": "Lytton",
-   "seasons": 1,
-   "record": "7-7",
-   "win_pct": 0.5,
-   "points_for": 2082.7,
-   "points_against": 1970.8,
-   "ppg": 148.76,
-   "all_play_pct": 0.61,
-   "playoff_record": "0-0",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 3,
-   "trades": 6,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 226.48,
-   "career_low": 111.12,
-   "avg_finish": null
-  },
-  {
    "manager": "Elo",
    "seasons": 1,
    "record": "7-7",
@@ -217,6 +191,32 @@
    "career_high": 159.46,
    "career_low": 78.1,
    "avg_finish": 5.0
+  },
+  {
+   "manager": "Lytton",
+   "seasons": 1,
+   "record": "7-7",
+   "win_pct": 0.5,
+   "points_for": 2082.7,
+   "points_against": 1970.8,
+   "ppg": 148.76,
+   "all_play_pct": 0.61,
+   "playoff_record": "0-0",
+   "playoff_appearances": 1,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 3,
+   "trades": 6,
+   "playoff_games": 0,
+   "playoff_wins": 0,
+   "playoff_win_pct": null,
+   "playoff_points": 0.0,
+   "playoff_ppg": null,
+   "career_high": 226.48,
+   "career_low": 111.12,
+   "avg_finish": null
   },
   {
    "manager": "Tim",
@@ -245,32 +245,6 @@
    "avg_finish": null
   },
   {
-   "manager": "Matthew",
-   "seasons": 2,
-   "record": "12-16",
-   "win_pct": 0.429,
-   "points_for": 3507.96,
-   "points_against": 3638.24,
-   "ppg": 125.28,
-   "all_play_pct": 0.48,
-   "playoff_record": "0-0",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 1,
-   "weekly_high_scores": 3,
-   "trades": 10,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 197.06,
-   "career_low": 84.7,
-   "avg_finish": 8.0
-  },
-  {
    "manager": "Elena",
    "seasons": 1,
    "record": "6-8",
@@ -295,6 +269,32 @@
    "career_high": 182.34,
    "career_low": 68.52,
    "avg_finish": null
+  },
+  {
+   "manager": "Matthew",
+   "seasons": 2,
+   "record": "12-16",
+   "win_pct": 0.429,
+   "points_for": 3507.96,
+   "points_against": 3638.24,
+   "ppg": 125.28,
+   "all_play_pct": 0.48,
+   "playoff_record": "0-0",
+   "playoff_appearances": 1,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 1,
+   "weekly_high_scores": 3,
+   "trades": 10,
+   "playoff_games": 0,
+   "playoff_wins": 0,
+   "playoff_win_pct": null,
+   "playoff_points": 0.0,
+   "playoff_ppg": null,
+   "career_high": 197.06,
+   "career_low": 84.7,
+   "avg_finish": 8.0
   },
   {
    "manager": "Ellen",
@@ -2711,16 +2711,16 @@
    },
    {
     "season": "2026",
-    "week": 3,
-    "manager": "Uncle Ben",
-    "player": "Mike Washington Jr.",
-    "bid": 50
+    "week": 14,
+    "manager": "Ellie",
+    "player": "Sean Tucker",
+    "bid": 57
    },
    {
     "season": "2026",
-    "week": 4,
-    "manager": "Emily",
-    "player": "Jaylen Wright",
+    "week": 3,
+    "manager": "Uncle Ben",
+    "player": "Mike Washington Jr.",
     "bid": 50
    }
   ],
@@ -2755,7 +2755,7 @@
    {
     "season": "2026",
     "manager": "Daniel",
-    "pickups": 67
+    "pickups": 68
    },
    {
     "season": "2025",
@@ -2764,12 +2764,12 @@
    },
    {
     "season": "2026",
-    "manager": "Tim",
-    "pickups": 46
+    "manager": "Ellen",
+    "pickups": 49
    },
    {
     "season": "2026",
-    "manager": "Ellen",
+    "manager": "Tim",
     "pickups": 46
    },
    {
@@ -3934,7 +3934,7 @@
  "seasons": [
   {
    "season": "2026",
-   "status": "in_season",
+   "status": "post_season",
    "complete": false,
    "regular_complete": true,
    "playoff_week_start": 15,
@@ -10551,16 +10551,6 @@
   },
   {
    "manager": "Daniel",
-   "player": "Andy Dalton",
-   "position": "QB",
-   "team": "ATL",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Daniel",
    "player": "Anthony Richardson Sr.",
    "position": "QB",
    "team": "IND",
@@ -10614,6 +10604,16 @@
    "player": "Kyle Monangai",
    "position": "RB",
    "team": "CHI",
+   "drafted": "Round 11",
+   "years_kept": 0,
+   "cost": 10,
+   "status": "Round 10"
+  },
+  {
+   "manager": "Daniel",
+   "player": "Romeo Doubs",
+   "position": "WR",
+   "team": "NE",
    "drafted": "Round 11",
    "years_kept": 0,
    "cost": 10,
@@ -11171,9 +11171,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Sione Vaki",
-   "position": "RB",
-   "team": "DET",
+   "player": "Devaughn Vele",
+   "position": "WR",
+   "team": "NO",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11181,9 +11181,19 @@
   },
   {
    "manager": "Ellen",
-   "player": "Devaughn Vele",
-   "position": "WR",
-   "team": "NO",
+   "player": "Raheim Sanders",
+   "position": "RB",
+   "team": "CLE",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Ellen",
+   "player": "Josh Williams",
+   "position": "RB",
+   "team": "TB",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11201,9 +11211,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Eli Raridon",
-   "position": "TE",
-   "team": "NE",
+   "player": "Jerry Jeudy",
+   "position": "WR",
+   "team": "CLE",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11211,9 +11221,9 @@
   },
   {
    "manager": "Ellen",
-   "player": "Jerry Jeudy",
-   "position": "WR",
-   "team": "CLE",
+   "player": "Pat Freiermuth",
+   "position": "TE",
+   "team": "PIT",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11234,16 +11244,6 @@
    "player": "Tony Pollard",
    "position": "RB",
    "team": "TEN",
-   "drafted": "Round 8",
-   "years_kept": 0,
-   "cost": 7,
-   "status": "Round 7"
-  },
-  {
-   "manager": "Ellen",
-   "player": "Brenton Strange",
-   "position": "TE",
-   "team": "JAX",
    "drafted": "Round 8",
    "years_kept": 0,
    "cost": 7,
@@ -11341,9 +11341,9 @@
   },
   {
    "manager": "Ellie",
-   "player": "Sam Roush",
-   "position": "TE",
-   "team": "CHI",
+   "player": "Sean Tucker",
+   "position": "RB",
+   "team": "TB",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
