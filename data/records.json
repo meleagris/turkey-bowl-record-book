@@ -1,7 +1,7 @@
 {
  "generated_through": {
   "season": "2026",
-  "week": 14
+  "week": 15
  },
  "history": [
   {
@@ -97,7 +97,7 @@
    "points_against": 3473.32,
    "ppg": 126.31,
    "all_play_pct": 0.516,
-   "playoff_record": "0-2",
+   "playoff_record": "0-3",
    "playoff_appearances": 2,
    "championships": 0,
    "runner_ups": 0,
@@ -105,11 +105,11 @@
    "turkeys": 0,
    "weekly_high_scores": 3,
    "trades": 10,
-   "playoff_games": 2,
+   "playoff_games": 3,
    "playoff_wins": 0,
    "playoff_win_pct": 0.0,
-   "playoff_points": 203.18,
-   "playoff_ppg": 101.59,
+   "playoff_points": 323.32,
+   "playoff_ppg": 107.77,
    "career_high": 180.4,
    "career_low": 79.12,
    "avg_finish": 4.0
@@ -149,7 +149,7 @@
    "points_against": 3450.36,
    "ppg": 129.27,
    "all_play_pct": 0.563,
-   "playoff_record": "0-2",
+   "playoff_record": "0-3",
    "playoff_appearances": 2,
    "championships": 0,
    "runner_ups": 0,
@@ -157,14 +157,40 @@
    "turkeys": 0,
    "weekly_high_scores": 2,
    "trades": 4,
-   "playoff_games": 2,
+   "playoff_games": 3,
    "playoff_wins": 0,
    "playoff_win_pct": 0.0,
-   "playoff_points": 259.3,
-   "playoff_ppg": 129.65,
+   "playoff_points": 388.18,
+   "playoff_ppg": 129.39,
    "career_high": 177.46,
    "career_low": 90.9,
    "avg_finish": 6.0
+  },
+  {
+   "manager": "Lytton",
+   "seasons": 1,
+   "record": "7-7",
+   "win_pct": 0.5,
+   "points_for": 2082.7,
+   "points_against": 1970.8,
+   "ppg": 148.76,
+   "all_play_pct": 0.61,
+   "playoff_record": "1-0",
+   "playoff_appearances": 1,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 3,
+   "trades": 6,
+   "playoff_games": 1,
+   "playoff_wins": 1,
+   "playoff_win_pct": 1.0,
+   "playoff_points": 178.7,
+   "playoff_ppg": 178.7,
+   "career_high": 226.48,
+   "career_low": 111.12,
+   "avg_finish": null
   },
   {
    "manager": "Elo",
@@ -191,32 +217,6 @@
    "career_high": 159.46,
    "career_low": 78.1,
    "avg_finish": 5.0
-  },
-  {
-   "manager": "Lytton",
-   "seasons": 1,
-   "record": "7-7",
-   "win_pct": 0.5,
-   "points_for": 2082.7,
-   "points_against": 1970.8,
-   "ppg": 148.76,
-   "all_play_pct": 0.61,
-   "playoff_record": "0-0",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 3,
-   "trades": 6,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 226.48,
-   "career_low": 111.12,
-   "avg_finish": null
   },
   {
    "manager": "Tim",
@@ -279,7 +279,7 @@
    "points_against": 3638.24,
    "ppg": 125.28,
    "all_play_pct": 0.48,
-   "playoff_record": "0-0",
+   "playoff_record": "1-0",
    "playoff_appearances": 1,
    "championships": 0,
    "runner_ups": 0,
@@ -287,11 +287,11 @@
    "turkeys": 1,
    "weekly_high_scores": 3,
    "trades": 10,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
+   "playoff_games": 1,
+   "playoff_wins": 1,
+   "playoff_win_pct": 1.0,
+   "playoff_points": 122.62,
+   "playoff_ppg": 122.62,
    "career_high": 197.06,
    "career_low": 84.7,
    "avg_finish": 8.0
@@ -1195,6 +1195,16 @@
     "optimal": 151.04
    },
    {
+    "season": "2026",
+    "week": 15,
+    "type": "playoff",
+    "manager": "Elisha",
+    "points": 120.14,
+    "opponent": "Matthew",
+    "opp_points": 122.62,
+    "optimal": 144.9
+   },
+   {
     "season": "2025",
     "week": 5,
     "type": "regular",
@@ -1386,6 +1396,16 @@
    },
    {
     "season": "2026",
+    "week": 15,
+    "type": "toilet_bowl",
+    "manager": "Mitchel",
+    "points": 149.82,
+    "opponent": "Elena",
+    "opp_points": 157.84,
+    "optimal": 165.22
+   },
+   {
+    "season": "2026",
     "week": 9,
     "type": "regular",
     "manager": "Lytton",
@@ -1463,6 +1483,16 @@
     "opponent": "Uncle Ben",
     "opp_points": 130.62,
     "optimal": 135.1
+   },
+   {
+    "season": "2026",
+    "week": 15,
+    "type": "toilet_bowl",
+    "manager": "Tim",
+    "points": 139.42,
+    "opponent": "Ellen",
+    "opp_points": 149.26,
+    "optimal": 153.26
    },
    {
     "season": "2025",
@@ -1563,26 +1593,6 @@
     "opponent": "Daniel",
     "opp_points": 149.4,
     "optimal": 150.88
-   },
-   {
-    "season": "2026",
-    "week": 13,
-    "type": "regular",
-    "manager": "Ellie",
-    "points": 163.74,
-    "opponent": "Lytton",
-    "opp_points": 172.44,
-    "optimal": 172.86
-   },
-   {
-    "season": "2025",
-    "week": 15,
-    "type": "playoff",
-    "manager": "Elo",
-    "points": 84.12,
-    "opponent": "Uncle Ben",
-    "opp_points": 91.3,
-    "optimal": 91.5
    }
   ]
  },
@@ -2672,17 +2682,17 @@
   "current": {
    "Daniel": "W1",
    "Uncle Ben": "W4",
-   "Elisha": "L1",
-   "Matthew": "W2",
+   "Elisha": "L2",
+   "Matthew": "W3",
    "Emily": "L1",
-   "Ellie": "W1",
+   "Ellie": "L1",
    "Elo": "W1",
    "TassioSS": "W2",
-   "Tim": "W1",
-   "Elena": "L2",
-   "Ellen": "L1",
-   "Lytton": "L1",
-   "Mitchel": "L3",
+   "Tim": "L1",
+   "Elena": "W1",
+   "Ellen": "W1",
+   "Lytton": "W1",
+   "Mitchel": "L4",
    "Devin": "W1"
   }
  },
@@ -2755,7 +2765,7 @@
    {
     "season": "2026",
     "manager": "Daniel",
-    "pickups": 68
+    "pickups": 70
    },
    {
     "season": "2025",
@@ -2990,10 +3000,10 @@
    },
    "Matthew": {
     "w": 2,
-    "l": 1,
+    "l": 2,
     "t": 0,
-    "pf": 353.12,
-    "pa": 328.9
+    "pf": 473.26,
+    "pa": 451.52
    },
    "Elo": {
     "w": 1,
@@ -3082,11 +3092,11 @@
     "pa": 476.92
    },
    "Elisha": {
-    "w": 1,
+    "w": 2,
     "l": 2,
     "t": 0,
-    "pf": 328.9,
-    "pa": 353.12
+    "pf": 451.52,
+    "pa": 473.26
    },
    "Ellie": {
     "w": 1,
@@ -3304,10 +3314,10 @@
    },
    "Lytton": {
     "w": 1,
-    "l": 1,
+    "l": 2,
     "t": 0,
-    "pf": 319.1,
-    "pa": 295.14
+    "pf": 447.98,
+    "pa": 473.84
    },
    "Tim": {
     "w": 1,
@@ -3485,10 +3495,10 @@
    },
    "Ellen": {
     "w": 0,
-    "l": 1,
+    "l": 2,
     "t": 0,
-    "pf": 129.74,
-    "pa": 131.4
+    "pf": 269.16,
+    "pa": 280.66
    },
    "Daniel": {
     "w": 0,
@@ -3556,11 +3566,11 @@
     "pa": 168.22
    },
    "Mitchel": {
-    "w": 0,
+    "w": 1,
     "l": 1,
     "t": 0,
-    "pf": 76.7,
-    "pa": 90.58
+    "pf": 234.54,
+    "pa": 240.4
    },
    "Lytton": {
     "w": 0,
@@ -3642,11 +3652,11 @@
     "pa": 112.86
    },
    "Tim": {
-    "w": 1,
+    "w": 2,
     "l": 0,
     "t": 0,
-    "pf": 131.4,
-    "pa": 129.74
+    "pf": 280.66,
+    "pa": 269.16
    },
    "Mitchel": {
     "w": 0,
@@ -3686,11 +3696,11 @@
     "pa": 247.08
    },
    "Ellie": {
-    "w": 1,
+    "w": 2,
     "l": 1,
     "t": 0,
-    "pf": 295.14,
-    "pa": 319.1
+    "pf": 473.84,
+    "pa": 447.98
    },
    "Uncle Ben": {
     "w": 1,
@@ -3794,10 +3804,10 @@
    },
    "Elena": {
     "w": 1,
-    "l": 0,
+    "l": 1,
     "t": 0,
-    "pf": 90.58,
-    "pa": 76.7
+    "pf": 240.4,
+    "pa": 234.54
    },
    "Devin": {
     "w": 1,
@@ -4401,8 +4411,8 @@
      "week": 15,
      "t1": "Matthew",
      "t2": "Elisha",
-     "s1": null,
-     "s2": null,
+     "s1": 122.62,
+     "s2": 120.14,
      "winner": null
     },
     {
@@ -4412,8 +4422,8 @@
      "week": 15,
      "t1": "Lytton",
      "t2": "Ellie",
-     "s1": null,
-     "s2": null,
+     "s1": 178.7,
+     "s2": 128.88,
      "winner": null
     },
     {
@@ -4478,8 +4488,8 @@
      "week": 15,
      "t1": "Ellen",
      "t2": "Tim",
-     "s1": null,
-     "s2": null,
+     "s1": 149.26,
+     "s2": 139.42,
      "winner": null
     },
     {
@@ -4489,8 +4499,8 @@
      "week": 15,
      "t1": "Elena",
      "t2": "Mitchel",
-     "s1": null,
-     "s2": null,
+     "s1": 157.84,
+     "s2": 149.82,
      "winner": null
     },
     {
@@ -5640,6 +5650,46 @@
      "winner_points": 132.04,
      "loser": "Mitchel",
      "loser_points": 113.4,
+     "tie": false
+    },
+    {
+     "week": 15,
+     "type": "playoff",
+     "round": "Quarterfinal",
+     "winner": "Lytton",
+     "winner_points": 178.7,
+     "loser": "Ellie",
+     "loser_points": 128.88,
+     "tie": false
+    },
+    {
+     "week": 15,
+     "type": "toilet_bowl",
+     "round": "Toilet Bowl",
+     "winner": "Elena",
+     "winner_points": 157.84,
+     "loser": "Mitchel",
+     "loser_points": 149.82,
+     "tie": false
+    },
+    {
+     "week": 15,
+     "type": "toilet_bowl",
+     "round": "Toilet Bowl",
+     "winner": "Ellen",
+     "winner_points": 149.26,
+     "loser": "Tim",
+     "loser_points": 139.42,
+     "tie": false
+    },
+    {
+     "week": 15,
+     "type": "playoff",
+     "round": "Quarterfinal",
+     "winner": "Matthew",
+     "winner_points": 122.62,
+     "loser": "Elisha",
+     "loser_points": 120.14,
      "tie": false
     }
    ],
@@ -10210,17 +10260,17 @@
   },
   {
    "manager": "Elisha",
-   "games": 30,
+   "games": 31,
    "best": 6,
    "worst": 3,
-   "now": "L1"
+   "now": "L2"
   },
   {
    "manager": "Ellie",
-   "games": 30,
+   "games": 31,
    "best": 6,
    "worst": 5,
-   "now": "W1"
+   "now": "L1"
   },
   {
    "manager": "Uncle Ben",
@@ -10231,10 +10281,10 @@
   },
   {
    "manager": "Matthew",
-   "games": 29,
+   "games": 30,
    "best": 4,
    "worst": 6,
-   "now": "W2"
+   "now": "W3"
   },
   {
    "manager": "Emily",
@@ -10245,31 +10295,31 @@
   },
   {
    "manager": "Tim",
-   "games": 14,
+   "games": 15,
    "best": 3,
    "worst": 3,
-   "now": "W1"
-  },
-  {
-   "manager": "Elena",
-   "games": 14,
-   "best": 3,
-   "worst": 4,
-   "now": "L2"
-  },
-  {
-   "manager": "Lytton",
-   "games": 14,
-   "best": 3,
-   "worst": 2,
    "now": "L1"
   },
   {
-   "manager": "Mitchel",
-   "games": 14,
+   "manager": "Elena",
+   "games": 15,
    "best": 3,
    "worst": 4,
-   "now": "L3"
+   "now": "W1"
+  },
+  {
+   "manager": "Lytton",
+   "games": 15,
+   "best": 3,
+   "worst": 2,
+   "now": "W1"
+  },
+  {
+   "manager": "Mitchel",
+   "games": 15,
+   "best": 3,
+   "worst": 4,
+   "now": "L4"
   },
   {
    "manager": "Devin",
@@ -10294,10 +10344,10 @@
   },
   {
    "manager": "Ellen",
-   "games": 14,
+   "games": 15,
    "best": 2,
    "worst": 4,
-   "now": "L1"
+   "now": "W1"
   }
  ],
  "rivals": [
@@ -10392,6 +10442,21 @@
    "avg_margin": 15.58
   },
   {
+   "a": "Elisha",
+   "b": "Matthew",
+   "games": 4,
+   "a_wins": 2,
+   "b_wins": 2,
+   "ties": 0,
+   "biggest": {
+    "winner": "Elisha",
+    "margin": 35.36,
+    "season": "2025",
+    "week": 11
+   },
+   "avg_margin": 13.24
+  },
+  {
    "a": "Daniel",
    "b": "Matthew",
    "games": 3,
@@ -10435,21 +10500,6 @@
     "week": 8
    },
    "avg_margin": 23.14
-  },
-  {
-   "a": "Elo",
-   "b": "Uncle Ben",
-   "games": 3,
-   "a_wins": 0,
-   "b_wins": 3,
-   "ties": 0,
-   "biggest": {
-    "winner": "Uncle Ben",
-    "margin": 51.46,
-    "season": "2025",
-    "week": 14
-   },
-   "avg_margin": 22.18
   }
  ],
  "draft_history": {
@@ -10504,16 +10554,6 @@
    "player": "Kedon Slovis",
    "position": "QB",
    "team": "ARI",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Daniel",
-   "player": "Josh Cameron",
-   "position": "WR",
-   "team": "JAX",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -10581,9 +10621,29 @@
   },
   {
    "manager": "Daniel",
+   "player": "Brenton Strange",
+   "position": "TE",
+   "team": "JAX",
+   "drafted": "Round 8",
+   "years_kept": 0,
+   "cost": 7,
+   "status": "Round 7"
+  },
+  {
+   "manager": "Daniel",
    "player": "Tyler Shough",
    "position": "QB",
    "team": "NO",
+   "drafted": "Round 9",
+   "years_kept": 0,
+   "cost": 8,
+   "status": "Round 8"
+  },
+  {
+   "manager": "Daniel",
+   "player": "Makai Lemon",
+   "position": "WR",
+   "team": "PHI",
    "drafted": "Round 9",
    "years_kept": 0,
    "cost": 8,
@@ -10604,16 +10664,6 @@
    "player": "Kyle Monangai",
    "position": "RB",
    "team": "CHI",
-   "drafted": "Round 11",
-   "years_kept": 0,
-   "cost": 10,
-   "status": "Round 10"
-  },
-  {
-   "manager": "Daniel",
-   "player": "Romeo Doubs",
-   "position": "WR",
-   "team": "NE",
    "drafted": "Round 11",
    "years_kept": 0,
    "cost": 10,
@@ -11021,19 +11071,9 @@
   },
   {
    "manager": "Elisha",
-   "player": "Xavier Restrepo",
-   "position": "WR",
-   "team": "TEN",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Elisha",
-   "player": "Mack Hollins",
-   "position": "WR",
-   "team": "NE",
+   "player": "Quinn Ewers",
+   "position": "QB",
+   "team": "JAX",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11071,9 +11111,19 @@
   },
   {
    "manager": "Elisha",
-   "player": "Mac Jones",
-   "position": "QB",
-   "team": "SF",
+   "player": "Tommy Tremble",
+   "position": "TE",
+   "team": "CAR",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Elisha",
+   "player": "Julius Chestnut",
+   "position": "RB",
+   "team": "TEN",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11551,19 +11601,19 @@
   },
   {
    "manager": "Emily",
-   "player": "Courtland Sutton",
-   "position": "WR",
-   "team": "DEN",
-   "drafted": "Round 6",
+   "player": "Cade Otton",
+   "position": "TE",
+   "team": "TB",
+   "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
    "status": "Round 5"
   },
   {
    "manager": "Emily",
-   "player": "Greg Dulcich",
-   "position": "TE",
-   "team": "MIA",
+   "player": "Andy Dalton",
+   "position": "QB",
+   "team": "ATL",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -12244,16 +12294,6 @@
    "player": "Omar Cooper Jr.",
    "position": "WR",
    "team": "NYJ",
-   "drafted": "Round 14",
-   "years_kept": 0,
-   "cost": 13,
-   "status": "Round 13"
-  },
-  {
-   "manager": "Tim",
-   "player": "Keaton Mitchell",
-   "position": "RB",
-   "team": "LAC",
    "drafted": "Round 14",
    "years_kept": 0,
    "cost": 13,

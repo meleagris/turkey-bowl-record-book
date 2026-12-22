@@ -1,5 +1,5 @@
 {
- "fetched": 1797402029,
+ "fetched": 1797968965,
  "players": {
   "1": [
    "GJ Kinne",
@@ -101,13 +101,13 @@
    "Xavier Hutchinson",
    "WR",
    "HOU",
-   null
+   "Questionable"
   ],
   "10219": [
    "Chris Rodriguez Jr.",
    "RB",
    "JAX",
-   "Out"
+   null
   ],
   "1022": [
    "Thaddeus Lewis",
@@ -119,7 +119,7 @@
    "Will Mallory",
    "TE",
    "IND",
-   "Out"
+   "IR"
   ],
   "10221": [
    "Ronnie Bell",
@@ -136,7 +136,7 @@
   "10223": [
    "Eric Gray",
    "RB",
-   "IND",
+   null,
    null
   ],
   "10224": [
@@ -149,7 +149,7 @@
    "Jonathan Mingo",
    "WR",
    "DAL",
-   "Out"
+   null
   ],
   "10226": [
    "Andrei Iosivas",
@@ -556,8 +556,8 @@
   "11056": [
    "Jared Wayne",
    "WR",
-   "MIA",
-   "Out"
+   null,
+   "Questionable"
   ],
   "11058": [
    "Blake Grupe",
@@ -904,7 +904,7 @@
   "11210": [
    "Malik Heath",
    "WR",
-   null,
+   "WAS",
    null
   ],
   "11213": [
@@ -1091,7 +1091,7 @@
    "Tommy DeVito",
    "QB",
    "NE",
-   "Questionable"
+   null
   ],
   "11298": [
    "Ryan Jones",
@@ -1355,7 +1355,7 @@
    "Jaleel McLaughlin",
    "RB",
    "LAC",
-   "Out"
+   null
   ],
   "1144": [
    "Cole Beasley",
@@ -1481,7 +1481,7 @@
    "Jalen Cropper",
    "WR",
    "NO",
-   "Out"
+   null
   ],
   "11508": [
    "Princeton Fant",
@@ -1637,7 +1637,7 @@
    "Joe Milton",
    "QB",
    "PHI",
-   null
+   "Questionable"
   ],
   "11558": [
    "Sam Hartman",
@@ -1691,7 +1691,7 @@
    "Jayden Daniels",
    "QB",
    "WAS",
-   null
+   "Questionable"
   ],
   "11567": [
    "Jordan Travis",
@@ -1757,7 +1757,7 @@
    "Will Shipley",
    "RB",
    "PHI",
-   null
+   "Questionable"
   ],
   "11578": [
    "Player Invalid",
@@ -1805,7 +1805,7 @@
    "Bucky Irving",
    "RB",
    "TB",
-   null
+   "Out"
   ],
   "11585": [
    "Player Invalid",
@@ -1883,7 +1883,7 @@
    "Theo Johnson",
    "TE",
    "NYG",
-   "Out"
+   null
   ],
   "11598": [
    "Tanner McLachlan",
@@ -2075,7 +2075,7 @@
    "Devontez Walker",
    "WR",
    "BAL",
-   "Questionable"
+   "IR"
   ],
   "11630": [
    "Roman Wilson",
@@ -2153,7 +2153,7 @@
    "Jaylen Wright",
    "RB",
    "MIA",
-   null
+   "Questionable"
   ],
   "11644": [
    "Cody Schrader",
@@ -2183,7 +2183,7 @@
    "Kedon Slovis",
    "QB",
    "ARI",
-   null
+   "Out"
   ],
   "11649": [
    "Kendall Milton",
@@ -2477,7 +2477,7 @@
    "Jeshaun Jones",
    "WR",
    "MIN",
-   null
+   "Out"
   ],
   "11913": [
    "Devron Harper",
@@ -2639,7 +2639,7 @@
    "Kameron Johnson",
    "WR",
    "TB",
-   null
+   "Out"
   ],
   "11995": [
    "Zack Annexstad",
@@ -3285,7 +3285,7 @@
   ],
   "12267": [
    "Qadir Ismail",
-   "WR",
+   "TE",
    "CHI",
    null
   ],
@@ -3694,7 +3694,7 @@
   "12457": [
    "Jaydon Blue",
    "RB",
-   null,
+   "NO",
    null
   ],
   "12458": [
@@ -3863,7 +3863,7 @@
    "Jack Bech",
    "WR",
    "LV",
-   "Questionable"
+   "Out"
   ],
   "12484": [
    "Jayden Higgins",
@@ -4073,7 +4073,7 @@
    "Tyler Warren",
    "TE",
    "IND",
-   null
+   "Questionable"
   ],
   "12519": [
    "Luther Burden III",
@@ -4151,7 +4151,7 @@
    "Jacory Croskey-Merritt",
    "RB",
    "WAS",
-   null
+   "Questionable"
   ],
   "12534": [
    "Kyle Monangai",
@@ -4175,7 +4175,7 @@
    "Brady Cook",
    "QB",
    "MIA",
-   null
+   "Out"
   ],
   "12539": [
    "Arian Smith",
@@ -4211,7 +4211,7 @@
    "LeQuint Allen Jr.",
    "RB",
    "JAX",
-   null
+   "Questionable"
   ],
   "12545": [
    "Tyler Shough",
@@ -4229,7 +4229,7 @@
    "Kyle Williams",
    "WR",
    "NE",
-   "Out"
+   null
   ],
   "12548": [
    "Lenny Krieg",
@@ -4361,7 +4361,7 @@
    "Tyler Loop",
    "K",
    "BAL",
-   "IR"
+   null
   ],
   "12713": [
    "Andy Borregales",
@@ -4499,7 +4499,7 @@
    "Keleki Latu",
    "TE",
    "BUF",
-   "Questionable"
+   "Out"
   ],
   "12772": [
    "Courtney Jackson",
@@ -4679,7 +4679,7 @@
    "Josh Kelly",
    "WR",
    "HOU",
-   "Out"
+   null
   ],
   "12849": [
    "Traeshon Holden",
@@ -4774,8 +4774,8 @@
   "12889": [
    "Beaux Collins",
    "WR",
-   "ATL",
-   "Out"
+   null,
+   null
   ],
   "12891": [
    "Jordan Bly",
@@ -5183,7 +5183,7 @@
    "Myles Price",
    "WR",
    "MIN",
-   "Out"
+   null
   ],
   "13079": [
    "Jahdae Walker",
@@ -5218,7 +5218,7 @@
   "13101": [
    "Gage Larvadain",
    "WR",
-   "BAL",
+   null,
    null
   ],
   "13108": [
@@ -5345,7 +5345,7 @@
    "Darius Cooper",
    "WR",
    "PHI",
-   "Questionable"
+   "Out"
   ],
   "13151": [
    "Nick Kallerup",
@@ -5675,13 +5675,13 @@
    "Carson Beck",
    "QB",
    "ARI",
-   "Out"
+   null
   ],
   "13273": [
    "Josh Cuevas",
    "TE",
    "BAL",
-   null
+   "Questionable"
   ],
   "13274": [
    "Germie Bernard",
@@ -5717,7 +5717,7 @@
    "Carnell Tate",
    "WR",
    "TEN",
-   null
+   "Out"
   ],
   "13280": [
    "Chamon Metayer",
@@ -5825,7 +5825,7 @@
    "Caleb Douglas",
    "WR",
    "MIA",
-   "Questionable"
+   null
   ],
   "13297": [
    "Reggie Virgil",
@@ -5867,7 +5867,7 @@
    "Antonio Williams",
    "WR",
    "WAS",
-   "Out"
+   null
   ],
   "13302": [
    "Adam Randall",
@@ -5903,7 +5903,7 @@
    "Marlin Klein",
    "TE",
    "HOU",
-   "Questionable"
+   "Out"
   ],
   "13308": [
    "Bauer Sharp",
@@ -5932,7 +5932,7 @@
   "13312": [
    "Josh Kattus",
    "TE",
-   null,
+   "MIN",
    null
   ],
   "13313": [
@@ -6041,7 +6041,7 @@
    "Malik Benson",
    "WR",
    "LV",
-   "Out"
+   null
   ],
   "1333": [
    "Russell Shepard",
@@ -6083,7 +6083,7 @@
    "Cole Payton",
    "QB",
    "PHI",
-   null
+   "Out"
   ],
   "13336": [
    "Dane Key",
@@ -6137,7 +6137,7 @@
    "Denzel Boston",
    "WR",
    "CLE",
-   "Out"
+   null
   ],
   "13347": [
    "Demond Claiborne",
@@ -6155,7 +6155,7 @@
    "Eli Stowers",
    "TE",
    "PHI",
-   null
+   "Questionable"
   ],
   "13350": [
    "Joe Fagnano",
@@ -6202,7 +6202,7 @@
   "13357": [
    "Lance Mason",
    "TE",
-   null,
+   "NE",
    null
   ],
   "1336": [
@@ -6263,7 +6263,7 @@
    "Jam Miller",
    "RB",
    "ATL",
-   null
+   "Out"
   ],
   "13404": [
    "Garrett Nussmeier",
@@ -6383,7 +6383,7 @@
    "Seth McGowan",
    "RB",
    "IND",
-   "Out"
+   null
   ],
   "13425": [
    "Jalon Daniels",
@@ -6443,7 +6443,7 @@
    "Will Kacmarek",
    "TE",
    "MIA",
-   "Questionable"
+   null
   ],
   "13435": [
    "Joe Royer",
@@ -6587,7 +6587,7 @@
    "Anthony Smith",
    "WR",
    "DAL",
-   null
+   "Out"
   ],
   "13592": [
    "Chandler Morris",
@@ -6626,7 +6626,7 @@
    "Out"
   ],
   "13603": [
-   "Gregory Desrosiers Jr.",
+   "Gregory Desrosiers",
    "RB",
    "LAC",
    null
@@ -6665,7 +6665,7 @@
    "Dillon Bell",
    "WR",
    "CLE",
-   "Out"
+   null
   ],
   "13624": [
    "Shaleak Knotts",
@@ -6827,7 +6827,7 @@
    "Hayden Large",
    "TE",
    "CHI",
-   "IR"
+   null
   ],
   "13725": [
    "Dominic Richardson",
@@ -6839,7 +6839,7 @@
    "Camden Brown",
    "WR",
    "DAL",
-   null
+   "Out"
   ],
   "1373": [
    "Geno Smith",
@@ -7024,8 +7024,8 @@
   "13827": [
    "Tanner Arkin",
    "TE",
-   "NE",
-   null
+   "GB",
+   "Out"
   ],
   "13830": [
    "Kyle Dixon",
@@ -7043,7 +7043,7 @@
    "Dominic Zvada",
    "K",
    "NYG",
-   null
+   "Out"
   ],
   "13834": [
    "Cody Hardy",
@@ -7240,7 +7240,7 @@
   "13923": [
    "Joshua Pitsenberger",
    "RB",
-   null,
+   "HOU",
    null
   ],
   "13929": [
@@ -7300,7 +7300,7 @@
   "13962": [
    "Cameron Dorner",
    "WR",
-   null,
+   "TEN",
    null
   ],
   "13963": [
@@ -7325,7 +7325,7 @@
    "Drew Stevens",
    "K",
    "WAS",
-   null
+   "IR"
   ],
   "1397": [
    "Brandon Bogotay",
@@ -7516,7 +7516,7 @@
   "14058": [
    "Malick Meiga",
    "WR",
-   "MIA",
+   null,
    null
   ],
   "1406": [
@@ -8831,7 +8831,7 @@
    "Chris Boswell",
    "K",
    "PIT",
-   null
+   "Out"
   ],
   "1948": [
    "Anthony Denham",
@@ -9449,7 +9449,7 @@
    "Mike Evans",
    "WR",
    "SF",
-   "Questionable"
+   "Out"
   ],
   "2217": [
    "Robert Herron",
@@ -10451,7 +10451,7 @@
    "Josh Johnson",
    "QB",
    "ARI",
-   null
+   "Out"
   ],
   "2600": [
    "Ricky Seale",
@@ -13667,7 +13667,7 @@
    "David Njoku",
    "TE",
    "LAC",
-   "Questionable"
+   null
   ],
   "4034": [
    "Christian McCaffrey",
@@ -13691,7 +13691,7 @@
    "Chris Godwin Jr.",
    "WR",
    "TB",
-   "Out"
+   null
   ],
   "4038": [
    "John Ross",
@@ -13727,7 +13727,7 @@
    "Patrick Mahomes",
    "QB",
    "KC",
-   "Questionable"
+   null
   ],
   "405": [
    "Kevin Ogletree",
@@ -15118,7 +15118,7 @@
   "4718": [
    "Dare Ogunbowale",
    "RB",
-   "HOU",
+   null,
    null
   ],
   "4719": [
@@ -15461,7 +15461,7 @@
    "Saquon Barkley",
    "RB",
    "PHI",
-   null
+   "Out"
   ],
   "4874": [
    "Chris Bazile",
@@ -15689,7 +15689,7 @@
    "Mason Rudolph",
    "QB",
    "PIT",
-   null
+   "Out"
   ],
   "4973": [
    "Hayden Hurst",
@@ -16486,7 +16486,7 @@
   "5230": [
    "Michael Badgley",
    "K",
-   null,
+   "PIT",
    null
   ],
   "5231": [
@@ -17759,7 +17759,7 @@
    "Josh Jacobs",
    "RB",
    "GB",
-   null
+   "Questionable"
   ],
   "5854": [
    "Drew Lock",
@@ -17957,7 +17957,7 @@
    "Lil'Jordan Humphrey",
    "WR",
    "DEN",
-   null
+   "Out"
   ],
   "5941": [
    "Felton Davis",
@@ -18077,7 +18077,7 @@
    "Justice Hill",
    "RB",
    "BAL",
-   null
+   "Questionable"
   ],
   "5997": [
    "Jazz Ferguson",
@@ -18119,7 +18119,7 @@
    "Travis Homer",
    "RB",
    "PIT",
-   "Out"
+   "IR"
   ],
   "6016": [
    "Dax Raymond",
@@ -18406,7 +18406,7 @@
   "6149": [
    "Darius Slayton",
    "WR",
-   null,
+   "MIN",
    null
   ],
   "6151": [
@@ -18737,7 +18737,7 @@
    "Olamide Zaccheaus",
    "WR",
    "ATL",
-   null
+   "Out"
   ],
   "6279": [
    "Brandon Dillon",
@@ -19061,7 +19061,7 @@
    "Ashton Dulin",
    "WR",
    "IND",
-   "Questionable"
+   null
   ],
   "6428": [
    "Taylor Cornelius",
@@ -19775,7 +19775,7 @@
    "Joe Burrow",
    "QB",
    "CIN",
-   null
+   "Questionable"
   ],
   "6778": [
    "Chris Streveler",
@@ -19799,7 +19799,7 @@
    "CeeDee Lamb",
    "WR",
    "DAL",
-   "Questionable"
+   null
   ],
   "6789": [
    "Henry Ruggs",
@@ -19817,7 +19817,7 @@
    "D'Andre Swift",
    "RB",
    "CHI",
-   "Out"
+   null
   ],
   "6794": [
    "Justin Jefferson",
@@ -19835,7 +19835,7 @@
    "Jalen Reagor",
    "WR",
    "MIA",
-   null
+   "Questionable"
   ],
   "68": [
    "Mario Manningham",
@@ -20123,7 +20123,7 @@
    "Salvon Ahmed",
    "RB",
    "CHI",
-   null
+   "Out"
   ],
   "6919": [
    "Thaddeus Moss",
@@ -20591,7 +20591,7 @@
    "Darnell Mooney",
    "WR",
    "NYG",
-   "Questionable"
+   "Out"
   ],
   "7091": [
    "Aaron Parker",
@@ -20873,7 +20873,7 @@
    "Reggie Gilliam",
    "RB",
    "NE",
-   null
+   "Questionable"
   ],
   "7210": [
    "Kendall Hinton",
@@ -21503,7 +21503,7 @@
    "Trevor Lawrence",
    "QB",
    "JAX",
-   "Questionable"
+   "Out"
   ],
   "7524": [
    "Player Invalid",
@@ -21515,7 +21515,7 @@
    "DeVonta Smith",
    "WR",
    "PHI",
-   null
+   "Questionable"
   ],
   "7526": [
    "Jaylen Waddle",
@@ -21527,7 +21527,7 @@
    "Mac Jones",
    "QB",
    "SF",
-   "Questionable"
+   null
   ],
   "7528": [
    "Najee Harris",
@@ -21551,7 +21551,7 @@
    "Feleipe Franks",
    "TE",
    "CAR",
-   null
+   "IR"
   ],
   "7532": [
    "Rakeem Boyd",
@@ -21586,7 +21586,7 @@
   "7537": [
    "Jaret Patterson",
    "RB",
-   "DEN",
+   null,
    null
   ],
   "7538": [
@@ -21641,7 +21641,7 @@
    "Amon-Ra St. Brown",
    "WR",
    "DET",
-   null
+   "Out"
   ],
   "7548": [
    "Tyler Vaughns",
@@ -21767,7 +21767,7 @@
    "Brevin Jordan",
    "TE",
    "HOU",
-   "Out"
+   null
   ],
   "7569": [
    "Nico Collins",
@@ -21785,7 +21785,7 @@
    "Rashod Bateman",
    "WR",
    "BAL",
-   "Out"
+   "NA"
   ],
   "7572": [
    "Kylin Hill",
@@ -21875,13 +21875,13 @@
    "Dyami Brown",
    "WR",
    "WAS",
-   "Out"
+   "IR"
   ],
   "7588": [
    "Javonte Williams",
    "RB",
    "DAL",
-   "Questionable"
+   null
   ],
   "7589": [
    "Ian Book",
@@ -22414,7 +22414,7 @@
   "7922": [
    "Riley Patterson",
    "K",
-   "BAL",
+   "WAS",
    null
   ],
   "7926": [
@@ -22667,7 +22667,7 @@
    "Shane Zylstra",
    "TE",
    null,
-   "Questionable"
+   null
   ],
   "8042": [
    "Chris Naggar",
@@ -22877,7 +22877,7 @@
    "Drake London",
    "WR",
    "ATL",
-   null
+   "Out"
   ],
   "8113": [
    "Player Invalid",
@@ -22898,9 +22898,9 @@
    null
   ],
   "8116": [
-   "Pierre Strong Jr.",
+   "Pierre Strong",
    "RB",
-   "GB",
+   "PIT",
    null
   ],
   "8117": [
@@ -22943,7 +22943,7 @@
    "Zonovan Knight",
    "RB",
    "ARI",
-   "Out"
+   null
   ],
   "8123": [
    "Hassan Haskins",
@@ -23021,7 +23021,7 @@
    "Treylon Burks",
    "WR",
    "WAS",
-   null
+   "Doubtful"
   ],
   "8136": [
    "Rachaad White",
@@ -23141,7 +23141,7 @@
    "Brian Robinson Jr.",
    "RB",
    "ATL",
-   "IR"
+   null
   ],
   "8155": [
    "Breece Hall",
@@ -23183,7 +23183,7 @@
    "Malik Willis",
    "QB",
    "MIA",
-   "IR"
+   null
   ],
   "8162": [
    "Sam Howell",
@@ -23219,7 +23219,7 @@
    "Skyy Moore",
    "WR",
    "GB",
-   "Out"
+   null
   ],
   "8169": [
    "Tre Turner",
@@ -23459,7 +23459,7 @@
    "Isiah Pacheco",
    "RB",
    "DET",
-   null
+   "Out"
   ],
   "8206": [
    "Skylar Thompson",
@@ -23597,7 +23597,7 @@
    "Teagan Quitoriano",
    "TE",
    "ARI",
-   null
+   "Out"
   ],
   "8228": [
    "Jaylen Warren",
@@ -23765,7 +23765,7 @@
    "Raheem Blackshear",
    "RB",
    null,
-   "Questionable"
+   null
   ],
   "8256": [
    "Player Invalid",
@@ -24071,12 +24071,12 @@
    "Drew Ogletree",
    "TE",
    "IND",
-   null
+   "Out"
   ],
   "8500": [
    "John FitzPatrick",
    "TE",
-   "KC",
+   null,
    null
   ],
   "8523": [
@@ -24341,7 +24341,7 @@
    "Rashid Shaheed",
    "WR",
    "SEA",
-   "Questionable"
+   null
   ],
   "868": [
    "Virgil Green",
@@ -24647,7 +24647,7 @@
    "Irvin Charles",
    "WR",
    "SEA",
-   "Questionable"
+   null
   ],
   "8863": [
    "Kaylon Geiger",
@@ -24761,7 +24761,7 @@
    "KaVontae Turpin",
    "WR",
    "DAL",
-   "Out"
+   null
   ],
   "8921": [
    "Maurice Alexander",
@@ -24899,7 +24899,7 @@
    "Jahmyr Gibbs",
    "RB",
    "DET",
-   "Out"
+   null
   ],
   "9222": [
    "Zach Evans",
@@ -24917,7 +24917,7 @@
    "Chase Brown",
    "RB",
    "CIN",
-   null
+   "Questionable"
   ],
   "9225": [
    "Tank Bigsby",
@@ -25061,7 +25061,7 @@
    "Tucker Kraft",
    "TE",
    "GB",
-   "Out"
+   "IR"
   ],
   "9485": [
    "Player Invalid",
@@ -25079,7 +25079,7 @@
    "Parker Washington",
    "WR",
    "JAX",
-   "Out"
+   null
   ],
   "9488": [
    "Jaxon Smith-Njigba",
@@ -25175,7 +25175,7 @@
    "Tank Dell",
    "WR",
    "HOU",
-   null
+   "Questionable"
   ],
   "9503": [
    "Jacob Copeland",
@@ -25217,7 +25217,7 @@
    "Bijan Robinson",
    "RB",
    "ATL",
-   null
+   "Questionable"
   ],
   "9510": [
    "Lew Nichols",
@@ -25313,7 +25313,7 @@
    "Zach Charbonnet",
    "RB",
    "SEA",
-   null
+   "Out"
   ],
   "9754": [
    "Quentin Johnston",
