@@ -167,32 +167,6 @@
    "avg_finish": 6.0
   },
   {
-   "manager": "Lytton",
-   "seasons": 1,
-   "record": "7-7",
-   "win_pct": 0.5,
-   "points_for": 2082.7,
-   "points_against": 1970.8,
-   "ppg": 148.76,
-   "all_play_pct": 0.61,
-   "playoff_record": "1-0",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 3,
-   "trades": 6,
-   "playoff_games": 1,
-   "playoff_wins": 1,
-   "playoff_win_pct": 1.0,
-   "playoff_points": 178.7,
-   "playoff_ppg": 178.7,
-   "career_high": 226.48,
-   "career_low": 111.12,
-   "avg_finish": null
-  },
-  {
    "manager": "Elo",
    "seasons": 1,
    "record": "7-7",
@@ -219,29 +193,29 @@
    "avg_finish": 5.0
   },
   {
-   "manager": "Tim",
+   "manager": "Lytton",
    "seasons": 1,
-   "record": "6-8",
-   "win_pct": 0.429,
-   "points_for": 1784.72,
-   "points_against": 1957.74,
-   "ppg": 127.48,
-   "all_play_pct": 0.422,
-   "playoff_record": "0-0",
-   "playoff_appearances": 0,
+   "record": "7-7",
+   "win_pct": 0.5,
+   "points_for": 2082.7,
+   "points_against": 1970.8,
+   "ppg": 148.76,
+   "all_play_pct": 0.61,
+   "playoff_record": "1-0",
+   "playoff_appearances": 1,
    "championships": 0,
    "runner_ups": 0,
    "thirds": 0,
    "turkeys": 0,
-   "weekly_high_scores": 1,
-   "trades": 7,
-   "playoff_games": 0,
-   "playoff_wins": 0,
-   "playoff_win_pct": null,
-   "playoff_points": 0.0,
-   "playoff_ppg": null,
-   "career_high": 162.84,
-   "career_low": 89.32,
+   "weekly_high_scores": 3,
+   "trades": 6,
+   "playoff_games": 1,
+   "playoff_wins": 1,
+   "playoff_win_pct": 1.0,
+   "playoff_points": 178.7,
+   "playoff_ppg": 178.7,
+   "career_high": 226.48,
+   "career_low": 111.12,
    "avg_finish": null
   },
   {
@@ -268,6 +242,32 @@
    "playoff_ppg": null,
    "career_high": 182.34,
    "career_low": 68.52,
+   "avg_finish": null
+  },
+  {
+   "manager": "Tim",
+   "seasons": 1,
+   "record": "6-8",
+   "win_pct": 0.429,
+   "points_for": 1784.72,
+   "points_against": 1957.74,
+   "ppg": 127.48,
+   "all_play_pct": 0.422,
+   "playoff_record": "0-0",
+   "playoff_appearances": 0,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 1,
+   "trades": 7,
+   "playoff_games": 0,
+   "playoff_wins": 0,
+   "playoff_win_pct": null,
+   "playoff_points": 0.0,
+   "playoff_ppg": null,
+   "career_high": 162.84,
+   "career_low": 89.32,
    "avg_finish": null
   },
   {
@@ -2728,10 +2728,10 @@
    },
    {
     "season": "2026",
-    "week": 3,
-    "manager": "Uncle Ben",
-    "player": "Mike Washington Jr.",
-    "bid": 50
+    "week": 15,
+    "manager": "Matthew",
+    "player": "Brian Robinson Jr.",
+    "bid": 56
    }
   ],
   "most_faab_spent_season": [
@@ -2757,15 +2757,15 @@
    },
    {
     "season": "2026",
-    "manager": "Emily",
-    "spent": 190
+    "manager": "Mitchel",
+    "spent": 200
    }
   ],
   "most_pickups_season": [
    {
     "season": "2026",
     "manager": "Daniel",
-    "pickups": 70
+    "pickups": 71
    },
    {
     "season": "2025",
@@ -2775,7 +2775,7 @@
    {
     "season": "2026",
     "manager": "Ellen",
-    "pickups": 49
+    "pickups": 50
    },
    {
     "season": "2026",
@@ -2783,9 +2783,9 @@
     "pickups": 46
    },
    {
-    "season": "2025",
-    "manager": "Elisha",
-    "pickups": 30
+    "season": "2026",
+    "manager": "Matthew",
+    "pickups": 31
    }
   ]
  },
@@ -4413,7 +4413,7 @@
      "t2": "Elisha",
      "s1": 122.62,
      "s2": 120.14,
-     "winner": null
+     "winner": "Matthew"
     },
     {
      "bracket": "playoff",
@@ -4424,7 +4424,7 @@
      "t2": "Ellie",
      "s1": 178.7,
      "s2": 128.88,
-     "winner": null
+     "winner": "Lytton"
     },
     {
      "bracket": "playoff",
@@ -4432,7 +4432,7 @@
      "name": "Semifinal",
      "week": 16,
      "t1": "Daniel",
-     "t2": null,
+     "t2": "Matthew",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4443,7 +4443,7 @@
      "name": "Semifinal",
      "week": 16,
      "t1": "Uncle Ben",
-     "t2": null,
+     "t2": "Lytton",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4453,8 +4453,8 @@
      "round": 2,
      "name": "Consolation",
      "week": 16,
-     "t1": null,
-     "t2": null,
+     "t1": "Elisha",
+     "t2": "Ellie",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4490,7 +4490,7 @@
      "t2": "Tim",
      "s1": 149.26,
      "s2": 139.42,
-     "winner": null
+     "winner": "Tim"
     },
     {
      "bracket": "toilet_bowl",
@@ -4501,7 +4501,7 @@
      "t2": "Mitchel",
      "s1": 157.84,
      "s2": 149.82,
-     "winner": null
+     "winner": "Mitchel"
     },
     {
      "bracket": "toilet_bowl",
@@ -4509,7 +4509,7 @@
      "name": "Toilet Bowl",
      "week": 16,
      "t1": "Emily",
-     "t2": null,
+     "t2": "Tim",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4520,7 +4520,7 @@
      "name": "Toilet Bowl",
      "week": 16,
      "t1": "Devin",
-     "t2": null,
+     "t2": "Mitchel",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4530,8 +4530,8 @@
      "round": 2,
      "name": "Toilet Bowl",
      "week": 16,
-     "t1": null,
-     "t2": null,
+     "t1": "Ellen",
+     "t2": "Elena",
      "s1": null,
      "s2": null,
      "winner": null
@@ -10561,6 +10561,16 @@
   },
   {
    "manager": "Daniel",
+   "player": "Isaac TeSlaa",
+   "position": "WR",
+   "team": "DET",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Daniel",
    "player": "Kaelon Black",
    "position": "RB",
    "team": "SF",
@@ -10634,16 +10644,6 @@
    "player": "Tyler Shough",
    "position": "QB",
    "team": "NO",
-   "drafted": "Round 9",
-   "years_kept": 0,
-   "cost": 8,
-   "status": "Round 8"
-  },
-  {
-   "manager": "Daniel",
-   "player": "Makai Lemon",
-   "position": "WR",
-   "team": "PHI",
    "drafted": "Round 9",
    "years_kept": 0,
    "cost": 8,
@@ -11241,6 +11241,16 @@
   },
   {
    "manager": "Ellen",
+   "player": "Xavier Restrepo",
+   "position": "WR",
+   "team": "TEN",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Ellen",
    "player": "Josh Williams",
    "position": "RB",
    "team": "TB",
@@ -11254,16 +11264,6 @@
    "player": "Reggie Virgil",
    "position": "WR",
    "team": "ARI",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Ellen",
-   "player": "Jerry Jeudy",
-   "position": "WR",
-   "team": "CLE",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -11911,16 +11911,6 @@
   },
   {
    "manager": "Matthew",
-   "player": "Brandon Aiyuk",
-   "position": "WR",
-   "team": "WAS",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Matthew",
    "player": "Chig Okonkwo",
    "position": "TE",
    "team": "WAS",
@@ -11991,6 +11981,16 @@
   },
   {
    "manager": "Matthew",
+   "player": "Brian Robinson Jr.",
+   "position": "RB",
+   "team": "ATL",
+   "drafted": "Round 13",
+   "years_kept": 0,
+   "cost": 12,
+   "status": "Round 12"
+  },
+  {
+   "manager": "Matthew",
    "player": "Jayden Daniels",
    "position": "QB",
    "team": "WAS",
@@ -12058,6 +12058,16 @@
    "years_kept": 0,
    "cost": 4,
    "status": "Round 4"
+  },
+  {
+   "manager": "Mitchel",
+   "player": "Gunnar Helm",
+   "position": "TE",
+   "team": "TEN",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
   },
   {
    "manager": "Mitchel",
@@ -12351,16 +12361,6 @@
   },
   {
    "manager": "Uncle Ben",
-   "player": "Joe Milton",
-   "position": "QB",
-   "team": "PHI",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Uncle Ben",
    "player": "Luther Burden III",
    "position": "WR",
    "team": "CHI",
@@ -12381,9 +12381,19 @@
   },
   {
    "manager": "Uncle Ben",
-   "player": "Dalton Schultz",
+   "player": "Eli Raridon",
    "position": "TE",
-   "team": "HOU",
+   "team": "NE",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Uncle Ben",
+   "player": "Seth McGowan",
+   "position": "RB",
+   "team": "IND",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
