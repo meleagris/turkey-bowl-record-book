@@ -1,6 +1,96 @@
 [
  {
   "adds": {
+   "10236": 12
+  },
+  "consenter_ids": [
+   12
+  ],
+  "created": 1798576471762,
+  "creator": "1370631003596427264",
+  "draft_picks": [],
+  "drops": {
+   "6819": 12
+  },
+  "leg": 16,
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "roster_ids": [
+   12
+  ],
+  "settings": {
+   "seq": 3,
+   "waiver_bid": 0
+  },
+  "status": "complete",
+  "status_updated": 1798618130031,
+  "transaction_id": "1443737999606046720",
+  "type": "waiver",
+  "waiver_budget": []
+ },
+ {
+  "adds": {
+   "13293": 12
+  },
+  "consenter_ids": [
+   12
+  ],
+  "created": 1798576431483,
+  "creator": "1370631003596427264",
+  "draft_picks": [],
+  "drops": {
+   "8205": 12
+  },
+  "leg": 16,
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "roster_ids": [
+   12
+  ],
+  "settings": {
+   "seq": 1,
+   "waiver_bid": 0
+  },
+  "status": "complete",
+  "status_updated": 1798618130031,
+  "transaction_id": "1443737830659485696",
+  "type": "waiver",
+  "waiver_budget": []
+ },
+ {
+  "adds": {
+   "2306": 9
+  },
+  "consenter_ids": [
+   9
+  ],
+  "created": 1798565325101,
+  "creator": "1133455527729745920",
+  "draft_picks": [],
+  "drops": {
+   "11565": 9
+  },
+  "leg": 16,
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "roster_ids": [
+   9
+  ],
+  "settings": {
+   "seq": 0,
+   "waiver_bid": 0
+  },
+  "status": "complete",
+  "status_updated": 1798618130031,
+  "transaction_id": "1443691247121240064",
+  "type": "waiver",
+  "waiver_budget": []
+ },
+ {
+  "adds": {
    "8250": 4
   },
   "consenter_ids": [
@@ -43,6 +133,36 @@
   "status_updated": 1798502193329,
   "transaction_id": "1443426453273210880",
   "type": "free_agent",
+  "waiver_budget": []
+ },
+ {
+  "adds": {
+   "13272": 7
+  },
+  "consenter_ids": [
+   7
+  ],
+  "created": 1798410456704,
+  "creator": "1128779037096144896",
+  "draft_picks": [],
+  "drops": {
+   "829": 7
+  },
+  "leg": 16,
+  "metadata": {
+   "notes": "Your waiver claim was processed successfully!"
+  },
+  "roster_ids": [
+   7
+  ],
+  "settings": {
+   "seq": 2,
+   "waiver_bid": 0
+  },
+  "status": "complete",
+  "status_updated": 1798618130031,
+  "transaction_id": "1443041681980026880",
+  "type": "waiver",
   "waiver_budget": []
  },
  {

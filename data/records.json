@@ -167,32 +167,6 @@
    "avg_finish": 6.0
   },
   {
-   "manager": "Lytton",
-   "seasons": 1,
-   "record": "7-7",
-   "win_pct": 0.5,
-   "points_for": 2082.7,
-   "points_against": 1970.8,
-   "ppg": 148.76,
-   "all_play_pct": 0.61,
-   "playoff_record": "2-0",
-   "playoff_appearances": 1,
-   "championships": 0,
-   "runner_ups": 0,
-   "thirds": 0,
-   "turkeys": 0,
-   "weekly_high_scores": 3,
-   "trades": 6,
-   "playoff_games": 2,
-   "playoff_wins": 2,
-   "playoff_win_pct": 1.0,
-   "playoff_points": 295.72,
-   "playoff_ppg": 147.86,
-   "career_high": 226.48,
-   "career_low": 111.12,
-   "avg_finish": null
-  },
-  {
    "manager": "Elo",
    "seasons": 1,
    "record": "7-7",
@@ -217,6 +191,32 @@
    "career_high": 159.46,
    "career_low": 78.1,
    "avg_finish": 5.0
+  },
+  {
+   "manager": "Lytton",
+   "seasons": 1,
+   "record": "7-7",
+   "win_pct": 0.5,
+   "points_for": 2082.7,
+   "points_against": 1970.8,
+   "ppg": 148.76,
+   "all_play_pct": 0.61,
+   "playoff_record": "2-0",
+   "playoff_appearances": 1,
+   "championships": 0,
+   "runner_ups": 0,
+   "thirds": 0,
+   "turkeys": 0,
+   "weekly_high_scores": 3,
+   "trades": 6,
+   "playoff_games": 2,
+   "playoff_wins": 2,
+   "playoff_win_pct": 1.0,
+   "playoff_points": 295.72,
+   "playoff_ppg": 147.86,
+   "career_high": 226.48,
+   "career_low": 111.12,
+   "avg_finish": null
   },
   {
    "manager": "Tim",
@@ -2784,7 +2784,7 @@
    },
    {
     "season": "2026",
-    "manager": "Matthew",
+    "manager": "Devin",
     "pickups": 32
    }
   ]
@@ -4435,7 +4435,7 @@
      "t2": "Matthew",
      "s1": 106.68,
      "s2": 128.96,
-     "winner": null
+     "winner": "Matthew"
     },
     {
      "bracket": "playoff",
@@ -4446,7 +4446,7 @@
      "t2": "Lytton",
      "s1": 111.58,
      "s2": 117.02,
-     "winner": null
+     "winner": "Lytton"
     },
     {
      "bracket": "playoff",
@@ -4457,15 +4457,15 @@
      "t2": "Ellie",
      "s1": 141.46,
      "s2": 135.16,
-     "winner": null
+     "winner": "Elisha"
     },
     {
      "bracket": "playoff",
      "round": 3,
      "name": "Championship",
      "week": 17,
-     "t1": null,
-     "t2": null,
+     "t1": "Matthew",
+     "t2": "Lytton",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4475,8 +4475,8 @@
      "round": 3,
      "name": "Third place",
      "week": 17,
-     "t1": null,
-     "t2": null,
+     "t1": "Daniel",
+     "t2": "Uncle Ben",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4512,7 +4512,7 @@
      "t2": "Tim",
      "s1": 88.96,
      "s2": 142.38,
-     "winner": null
+     "winner": "Emily"
     },
     {
      "bracket": "toilet_bowl",
@@ -4523,7 +4523,7 @@
      "t2": "Mitchel",
      "s1": 113.52,
      "s2": 156.28,
-     "winner": null
+     "winner": "Devin"
     },
     {
      "bracket": "toilet_bowl",
@@ -4534,15 +4534,15 @@
      "t2": "Elena",
      "s1": 115.44,
      "s2": 124.62,
-     "winner": null
+     "winner": "Ellen"
     },
     {
      "bracket": "toilet_bowl",
      "round": 3,
      "name": "Toilet Bowl final",
      "week": 17,
-     "t1": null,
-     "t2": null,
+     "t1": "Emily",
+     "t2": "Devin",
      "s1": null,
      "s2": null,
      "winner": null
@@ -4552,8 +4552,8 @@
      "round": 3,
      "name": "Toilet Bowl",
      "week": 17,
-     "t1": null,
-     "t2": null,
+     "t1": "Tim",
+     "t2": "Mitchel",
      "s1": null,
      "s2": null,
      "winner": null
@@ -10841,16 +10841,6 @@
   },
   {
    "manager": "Devin",
-   "player": "Michael Pittman Jr.",
-   "position": "WR",
-   "team": "PIT",
-   "drafted": "Round 9",
-   "years_kept": 0,
-   "cost": 8,
-   "status": "Round 8"
-  },
-  {
-   "manager": "Devin",
    "player": "Jordan Mason",
    "position": "RB",
    "team": "MIN",
@@ -10868,6 +10858,26 @@
    "years_kept": 0,
    "cost": 9,
    "status": "Round 9"
+  },
+  {
+   "manager": "Devin",
+   "player": "Ja'Kobi Lane",
+   "position": "WR",
+   "team": "BAL",
+   "drafted": "Round 10",
+   "years_kept": 0,
+   "cost": 9,
+   "status": "Round 9"
+  },
+  {
+   "manager": "Devin",
+   "player": "Dalton Kincaid",
+   "position": "TE",
+   "team": "BUF",
+   "drafted": "Round 11",
+   "years_kept": 0,
+   "cost": 10,
+   "status": "Round 10"
   },
   {
    "manager": "Devin",
@@ -10898,16 +10908,6 @@
    "years_kept": 0,
    "cost": 12,
    "status": "Round 12"
-  },
-  {
-   "manager": "Devin",
-   "player": "Isiah Pacheco",
-   "position": "RB",
-   "team": "DET",
-   "drafted": "Round 14",
-   "years_kept": 0,
-   "cost": 13,
-   "status": "Round 13"
   },
   {
    "manager": "Devin",
@@ -11691,16 +11691,6 @@
   },
   {
    "manager": "Emily",
-   "player": "Andy Dalton",
-   "position": "QB",
-   "team": "ATL",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
-  },
-  {
-   "manager": "Emily",
    "player": "Dontayvion Wicks",
    "position": "WR",
    "team": "PHI",
@@ -11761,6 +11751,16 @@
   },
   {
    "manager": "Emily",
+   "player": "Carson Beck",
+   "position": "QB",
+   "team": "ARI",
+   "drafted": "Round 15",
+   "years_kept": 0,
+   "cost": 14,
+   "status": "Round 14"
+  },
+  {
+   "manager": "Emily",
    "player": "Bijan Robinson",
    "position": "RB",
    "team": "ATL",
@@ -11768,16 +11768,6 @@
    "years_kept": 0,
    "cost": null,
    "status": "Not keepable"
-  },
-  {
-   "manager": "Lytton",
-   "player": "J.J. McCarthy",
-   "position": "QB",
-   "team": "NYG",
-   "drafted": "Undrafted",
-   "years_kept": 0,
-   "cost": 5,
-   "status": "Round 5"
   },
   {
    "manager": "Lytton",
@@ -11794,6 +11784,16 @@
    "player": "Konata Mumpfield",
    "position": "WR",
    "team": "LAR",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Lytton",
+   "player": "Jameis Winston",
+   "position": "QB",
+   "team": "NYG",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -12048,16 +12048,6 @@
    "years_kept": 0,
    "cost": 11,
    "status": "Round 11"
-  },
-  {
-   "manager": "Matthew",
-   "player": "Brian Robinson Jr.",
-   "position": "RB",
-   "team": "ATL",
-   "drafted": "Round 13",
-   "years_kept": 0,
-   "cost": 12,
-   "status": "Round 12"
   },
   {
    "manager": "Matthew",
@@ -12431,6 +12421,16 @@
   },
   {
    "manager": "Uncle Ben",
+   "player": "Savion Williams",
+   "position": "WR",
+   "team": "GB",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Uncle Ben",
    "player": "Luther Burden III",
    "position": "WR",
    "team": "CHI",
@@ -12451,9 +12451,9 @@
   },
   {
    "manager": "Uncle Ben",
-   "player": "Eli Raridon",
-   "position": "TE",
-   "team": "NE",
+   "player": "Cade Klubnik",
+   "position": "QB",
+   "team": "NYJ",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -12464,6 +12464,16 @@
    "player": "Seth McGowan",
    "position": "RB",
    "team": "IND",
+   "drafted": "Undrafted",
+   "years_kept": 0,
+   "cost": 5,
+   "status": "Round 5"
+  },
+  {
+   "manager": "Uncle Ben",
+   "player": "Mike Gesicki",
+   "position": "TE",
+   "team": "CIN",
    "drafted": "Undrafted",
    "years_kept": 0,
    "cost": 5,
@@ -12518,26 +12528,6 @@
    "years_kept": 0,
    "cost": 9,
    "status": "Round 9"
-  },
-  {
-   "manager": "Uncle Ben",
-   "player": "Hunter Henry",
-   "position": "TE",
-   "team": "NE",
-   "drafted": "Round 13",
-   "years_kept": 0,
-   "cost": 12,
-   "status": "Round 12"
-  },
-  {
-   "manager": "Uncle Ben",
-   "player": "Malachi Fields",
-   "position": "WR",
-   "team": "NYG",
-   "drafted": "Round 14",
-   "years_kept": 0,
-   "cost": 13,
-   "status": "Round 13"
   },
   {
    "manager": "Uncle Ben",
